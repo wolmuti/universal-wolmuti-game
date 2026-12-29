@@ -1,0 +1,7 @@
+const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process');
+const [,,ver,mode,a,b,out]=process.argv,beats=JSON.parse(fs.readFileSync(__dirname+'/beats.json'))[ver];
+(async()=>{const br=await chromium.launch({args:['--allow-file-access-from-files']}),p=await br.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>{console.error(String(e))});
+await p.goto('file://'+__dirname+'/page.html');await p.evaluate(async([v,b])=>{await document.fonts.load('700 50px Fred');await document.fonts.load('500 50px Fred');await document.fonts.load('600 50px Fred');setup(v,b);window.g=document.getElementById('c').getContext('2d');window.sn=(T,q)=>{draw(g,T);return document.getElementById('c').toDataURL('image/jpeg',q).slice(23)}},[ver,beats]);
+if(mode==='shots'){for(const t of a.split(','))fs.writeFileSync(`${out||b}/${ver}_${(+t).toFixed(2).padStart(5,'0')}.jpg`,Buffer.from(await p.evaluate(t=>sn(t,.8),+t),'base64'))}
+else{const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=in_range=full:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','16','-threads','1','-video_track_timescale','30000',out],{stdio:['pipe','inherit','inherit']});for(let f=+a;f<+b;f++){const d=Buffer.from(await p.evaluate(t=>sn(t,.95),f/30),'base64');if(!ff.stdin.write(d))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))}
+await br.close()})();
