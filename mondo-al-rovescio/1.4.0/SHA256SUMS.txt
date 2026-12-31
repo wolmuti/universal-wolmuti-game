@@ -1,0 +1,2 @@
+b660f81e2c1270a6b2182de63c12bee292577758d47e6a2fb7151866dd10109d  wolmuti-mondo-al-rovescio-1.4.0-universal.apk
+bf89c3ab51f27fb8a1814e214dd1e400350903a2325cf7d6a5eff45483792415  wolmuti-mondo-al-rovescio-1.4.0-wordpress.zip

@@ -1,0 +1,26 @@
+name: Controlli
+on:
+  push:
+  schedule:
+    - cron: "17 5 * * 1"
+permissions:
+  contents: read
+jobs:
+  controlli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Impronte dei file
+        run: for f in $(find . -name SHA256SUMS.txt); do (cd "$(dirname "$f")" && sha256sum -c SHA256SUMS.txt); done
+      - name: Codice del plugin e segreti
+        run: |
+          mkdir /tmp/x && for z in $(find . -name '*.zip'); do unzip -q "$z" -d "/tmp/x/$(basename "$z")"; done
+          find /tmp/x -name '*.php' -print0 | xargs -0 -n1 php -l
+          ! grep -rIlE 'PRIVATE KEY|ghp_[A-Za-z0-9]{20}|github_pat_|AKIA[0-9A-Z]{16}' /tmp/x --include='*' . --exclude-dir=.git --exclude=controlli.yml
+          test -z "$(find . /tmp/x -name '*.keystore' -o -name '*.jks' -o -name 'password*')"
+      - name: Antivirus
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q clamav
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam
+          clamscan -r --infected --exclude-dir=.git . /tmp/x
