@@ -1,0 +1,2 @@
+d61671a4042cd9199990c1b3ff62c520761bd88c92892afaed177f65865f30bd  wolmuti-attack-0.1.0-beta.5.apk
+2e335867bb0a1c358050fde6c79844557ec2c7e8166c8a9085fc55c44002245b  wolmuti-attack-0.1.0-beta.5-wordpress.zip
