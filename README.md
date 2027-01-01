@@ -92,11 +92,16 @@ Un mondo di pianeti si è fermato sotto la ruggine. Corri, salta, spara e rimett
 
 https://wolmuti.com/it/wolmuti-attack/
 
+**Novità 0.1.0-beta.6**
+
+- Aggiunto: Ogni tasto si può cambiare in «Comandi», anche durante la pausa.
+- Modificato: Tasti più comodi: le due mani non si incontrano più, sia con le frecce sia con le lettere; I consigli nel gioco mostrano i tasti che usi davvero.
+
 **Novità 0.1.0-beta.5**
 
 - Aggiunto: Prima versione pubblica: un livello in tre zone, con Ruggine alla fine; La cometa che cattura i colpi nemici e la fionda delle lune; Grafica 3D o 2D a scelta, scene animate che si possono saltare e comandi speciali da scoprire; Tre gradi di difficoltà, due scorciatoie e il Saltamolla da guidare; Si riparte dall’ultimo faro raggiunto, anche su un altro dispositivo con un codice; Cinque lingue, tastiera, controller e comandi al tocco.
 
-Leggi la licenza: [licenza/it.txt](wolmuti-attack/0.1.0-beta.5/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.5/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](wolmuti-attack/0.1.0-beta.6/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.6/SHA256SUMS.txt)
 
 ## English: Wolmuti Attack (BETA)
 
@@ -104,11 +109,16 @@ A world of planets has ground to a halt under the rust. Run, jump, shoot and get
 
 https://wolmuti.com/en/wolmuti-attack-game/
 
+**What’s new 0.1.0-beta.6**
+
+- Added: You can change every key in “Controls”, even while paused.
+- Changed: Comfier keys: your hands no longer get in each other’s way, with the arrows or with the letters; The tips in the game show the keys you actually use.
+
 **What’s new 0.1.0-beta.5**
 
 - Added: First public version: one level in three zones, with Rust at the end; The comet that catches enemy shots and the slingshot around the moons; 3D or 2D graphics, animated scenes you can skip and special commands to discover; Three difficulty settings, two shortcuts and the Springwalker to drive; Restart from the last beacon you reached, even on another device with a code; Five languages, keyboard, controller and touch controls.
 
-Read the licence: [licenza/en.txt](wolmuti-attack/0.1.0-beta.5/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.5/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](wolmuti-attack/0.1.0-beta.6/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.6/SHA256SUMS.txt)
 
 ## Français: Wolmuti Attack (BETA)
 
@@ -116,11 +126,16 @@ Un monde de planètes s’est arrêté sous la rouille. Cours, saute, tire et re
 
 https://wolmuti.com/fr/wolmuti-attack-jeu/
 
+**Nouveautés 0.1.0-beta.6**
+
+- Ajouté: Chaque touche se change dans « Commandes », même pendant la pause.
+- Modifié: Touches plus confortables : tes deux mains ne se gênent plus, avec les flèches comme avec les lettres; Les conseils du jeu montrent les touches que tu utilises vraiment.
+
 **Nouveautés 0.1.0-beta.5**
 
 - Ajouté: Première version publique : un niveau en trois zones, avec Rouille à la fin; La comète qui attrape les tirs ennemis et la fronde des lunes; Graphismes 3D ou 2D au choix, scènes animées que tu peux passer et commandes spéciales à découvrir; Trois niveaux de difficulté, deux raccourcis et le Sauteressort à piloter; On repart du dernier phare atteint, même sur un autre appareil grâce à un code; Cinq langues, clavier, manette et commandes tactiles.
 
-Lire la licence: [licenza/fr.txt](wolmuti-attack/0.1.0-beta.5/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.5/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](wolmuti-attack/0.1.0-beta.6/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.6/SHA256SUMS.txt)
 
 ## Português: Wolmuti Attack (BETA)
 
@@ -128,11 +143,16 @@ Um mundo de planetas parou debaixo da ferrugem. Corre, salta, dispara e volta a 
 
 https://wolmuti.com/pt/wolmuti-attack-jogo/
 
+**Novidades 0.1.0-beta.6**
+
+- Adicionado: Podes mudar cada tecla em «Comandos», mesmo durante a pausa.
+- Alterado: Teclas mais confortáveis: as duas mãos já não se atrapalham, com as setas ou com as letras; Os conselhos do jogo mostram as teclas que usas mesmo.
+
 **Novidades 0.1.0-beta.5**
 
 - Adicionado: Primeira versão pública: um nível em três zonas, com Ferrugem no fim; O cometa que apanha os disparos inimigos e a fisga das luas; Gráficos 3D ou 2D à escolha, cenas animadas que podes saltar e comandos especiais para descobrir; Três graus de dificuldade, dois atalhos e o Saltamola para conduzir; Recomeça-se do último farol alcançado, mesmo noutro dispositivo, com um código; Cinco línguas, teclado, comando e controlos tácteis.
 
-Ler a licença: [licenza/pt.txt](wolmuti-attack/0.1.0-beta.5/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.5/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](wolmuti-attack/0.1.0-beta.6/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.6/SHA256SUMS.txt)
 
 ## Español: Wolmuti Attack (BETA)
 
@@ -140,8 +160,13 @@ Un mundo de planetas se ha parado bajo el óxido. Corre, salta, dispara y ponlo 
 
 https://wolmuti.com/es/wolmuti-attack-juego/
 
+**Novedades 0.1.0-beta.6**
+
+- Añadido: Cada tecla se puede cambiar en «Controles», también durante la pausa.
+- Cambiado: Teclas más cómodas: las dos manos ya no se estorban, con las flechas o con las letras; Los consejos del juego muestran las teclas que usas de verdad.
+
 **Novedades 0.1.0-beta.5**
 
 - Añadido: Primera versión pública: un nivel en tres zonas, con Óxido al final; El cometa que atrapa los disparos enemigos y el tirachinas de las lunas; Gráficos 3D o 2D a elegir, escenas animadas que puedes saltar y comandos especiales por descubrir; Tres grados de dificultad, dos atajos y el Saltamuelle para conducir; Se sigue desde el último faro alcanzado, también en otro dispositivo con un código; Cinco idiomas, teclado, mando y controles táctiles.
 
-Leer la licencia: [licenza/es.txt](wolmuti-attack/0.1.0-beta.5/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.5/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](wolmuti-attack/0.1.0-beta.6/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.1.0-beta.6/SHA256SUMS.txt)
