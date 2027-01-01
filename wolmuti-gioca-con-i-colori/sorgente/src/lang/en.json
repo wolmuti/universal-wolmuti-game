@@ -1,0 +1,656 @@
+{
+ "name": "English",
+ "title": "Wolmuti Plays with Colours",
+ "h1": [
+  "Wolmuti",
+  "plays with colours"
+ ],
+ "play": "Colour",
+ "age": "Ages 3 and up",
+ "lead": "Pick a white picture, grab your colours and listen to Wolmuti’s stories.",
+ "choose": "What shall we colour?",
+ "home": "Home",
+ "back": "Back to the pictures",
+ "grown": "For grown-ups",
+ "close": "Close",
+ "done": "already started",
+ "themes": {
+  "animals": "Animals",
+  "sea": "Sea",
+  "space": "Space",
+  "tales": "Fairy tales",
+  "wheels": "On the move",
+  "dinos": "Dinosaurs",
+  "farm": "Farm",
+  "yummy": "Yummy",
+  "garden": "Garden",
+  "party": "Parties",
+  "toys": "Toys",
+  "free": "Blank page"
+ },
+ "tools": {
+  "pencil": "Pencil",
+  "crayon": "Crayon",
+  "marker": "Marker",
+  "brush": "Paintbrush",
+  "glitter": "Glitter",
+  "stamp": "Stamps",
+  "fill": "Paint bucket",
+  "rubber": "Eraser"
+ },
+ "stamps": {
+  "star": "Star",
+  "heart": "Heart",
+  "flower": "Flower",
+  "paw": "Paw",
+  "drop": "Drop"
+ },
+ "colors": [
+  "red",
+  "orange",
+  "yellow",
+  "light green",
+  "green",
+  "turquoise",
+  "light blue",
+  "blue",
+  "purple",
+  "lilac",
+  "pink",
+  "magenta",
+  "peach",
+  "brown",
+  "grey",
+  "black",
+  "white",
+  "rainbow"
+ ],
+ "colorBar": "Colours",
+ "toolBar": "Ways to colour",
+ "size": "Size",
+ "sizes": [
+  "small",
+  "medium",
+  "large"
+ ],
+ "undo": "Undo",
+ "redo": "Redo",
+ "save": "Save",
+ "clear": "Start again",
+ "clearAsk": "Would you like a clean page?",
+ "clearInfo": "Your coloured picture will be erased. You can still bring it back with “Undo” while you stay here.",
+ "yes": "Yes, erase it",
+ "no": "No, keep it",
+ "saveInfo": "Press and hold the picture, then choose to save it to your photos. On a computer, right-click it.",
+ "download": "Download the picture",
+ "saveAlt": "Your coloured picture",
+ "pause": "Pause the story",
+ "resume": "Carry on with the story",
+ "next": "Another story",
+ "paper": "Colouring page: {name}. On a keyboard, move with the arrow keys and press Space to put the colour down or lift it.",
+ "music": "Music",
+ "voice": "Wolmuti’s voice",
+ "sounds": "Sounds",
+ "inside": "Stay inside the lines",
+ "insideInfo": "The colour stays in the part you touch. Turn it off to colour everywhere.",
+ "noVoice": "This device has no English voice, so you can read the stories in the speech bubble.",
+ "settings": "Settings",
+ "language": "Language",
+ "manual": "Manual",
+ "legal": "Licence and news",
+ "bug": "Support",
+ "man": [
+  [
+   "Choosing",
+   "Tap a theme, then a picture. Pictures you have started are kept just as you left them."
+  ],
+  [
+   "Colouring",
+   "Pick a colour and a way to colour, then slide your finger over the page. The bucket fills a whole part with one tap."
+  ],
+  [
+   "Inside the lines",
+   "The colour stays in the part you touch. You can turn this off in Settings."
+  ],
+  [
+   "The stories",
+   "Wolmuti tells stories while you colour. You can pause or ask for another one."
+  ],
+  [
+   "Keyboard",
+   "With the page selected, the arrow keys move the colour and Space puts it down or lifts it. Ctrl+Z undoes."
+  ],
+  [
+   "Your pictures",
+   "They are saved automatically on this device and never leave it. To keep one in your photos, use “Save”."
+  ]
+ ],
+ "newsTitle": "New in version 0.1.0-beta.1",
+ "news": "First test version: 89 pictures in 11 themes, a blank sheet, 8 ways to colour, a story for every picture, original music and five languages.",
+ "info": "Recommended age: 3 and up, with an adult nearby. No advertising, no purchases, no data collected. Imagined by us, made with AI: code, drawings, stories and music.",
+ "parts": "Components",
+ "partsInfo": "Montserrat and Inter fonts, under the SIL Open Font License 1.1. Everything else is original.",
+ "licence": "Licence",
+ "ofl": "Font licence text",
+ "bugInfo": "Write to support@wolmuti.com and add these lines. Nothing is sent automatically: you read it and you send it.",
+ "copy": "Copy the lines",
+ "copied": "Copied.",
+ "mail": "Write an email",
+ "site": "Go to the website",
+ "stories": {
+  "cat": [
+   "Crumb and the moon",
+   "Once upon a time there was a cat called Crumb who wanted to catch the moon.",
+   "One evening he saw a big round ball of wool. There it is, he said, it fell down!",
+   "He chased it under the bed, over the sofa and behind the door.",
+   "Round and round went the wool, until Crumb was tied up in a bow.",
+   "So he began to laugh, and at the window the moon laughed too.",
+   "Did you know? Cats sleep for more than twelve hours a day."
+  ],
+  "elephant": [
+   "Nina’s big sneeze",
+   "Nina the little elephant had a cold as big as she was.",
+   "Achoo! Away flew the giraffe’s hat.",
+   "Achoo! Away flew the monkey’s hat too.",
+   "Her friends gave her a very, very long scarf, just for her trunk.",
+   "Nina got better, and now her trunk blows nothing but soap bubbles.",
+   "Did you know? An elephant sucks up water with its trunk, then squirts it into its mouth."
+  ],
+  "butterfly": [
+   "The white butterfly",
+   "One morning Lilla the butterfly woke up white all over.",
+   "She asked the poppy for a little red, and the poppy said yes.",
+   "She asked the sky for a little blue, and the sun for a little yellow.",
+   "Her wings turned into a rainbow.",
+   "Now, when she flies, she tickles the flowers to say thank you.",
+   "Did you know? Butterflies taste with their feet."
+  ],
+  "whale": [
+   "The singing whale",
+   "Wave the whale sang so well that the boats would dance.",
+   "One day she lost her voice. The sea went very, very quiet.",
+   "A little fish brought her seaweed tea with lots of honey.",
+   "Wave gargled so hugely that it rained all over the beach.",
+   "Then she sang the longest lullaby in the world.",
+   "Did you know? The blue whale is the biggest animal there is."
+  ],
+  "octopus": [
+   "Otto’s gloves",
+   "Otto the octopus had eight arms and not a single glove.",
+   "Granny Starfish made him a red one, a blue one, a yellow one…",
+   "But by the time she reached the eighth, the first was already lost!",
+   "Otto looked everywhere. A crab was wearing it as a hat.",
+   "It suited the crab so well that Otto let him keep it.",
+   "Did you know? An octopus has three hearts."
+  ],
+  "turtle": [
+   "The party under the sea",
+   "Lina the turtle set off for the party, very, very slowly.",
+   "On the way she said hello to every fish, every shell and every bubble.",
+   "When she arrived, the party was over. Oh, what a pity!",
+   "But everyone she had greeted had followed her.",
+   "So the party began again, and it was even better.",
+   "Did you know? Sea turtles hatch from eggs on the beach."
+  ],
+  "rocket": [
+   "The rocket and the dark",
+   "Pim was a little rocket who was a bit afraid of the dark.",
+   "Up and up he went, above the clouds, with his eyes shut.",
+   "Then he opened one, and saw a tiny star waving at him.",
+   "He opened the other, and saw a thousand stars shining just for him.",
+   "The dark, thought Pim, is there to make the stars sparkle.",
+   "Did you know? In space, astronauts sleep strapped in so they don’t float away."
+  ],
+  "alien": [
+   "Zizi looks for a hello",
+   "Zizi had three eyes, two antennae and no words at all.",
+   "So Zizi came to Earth to find a nice one to take home.",
+   "Zizi tried woof, and a dog answered. Zizi tried meow, and a cat came.",
+   "Then Zizi met a child, who waved and said: hello!",
+   "Zizi put it in a pocket, and now everyone on that planet says hello.",
+   "Did you know? Nobody has met an alien yet, but scientists are looking."
+  ],
+  "planets": [
+   "The planets’ ring dance",
+   "Long ago the planets stood still, and they were very bored.",
+   "Let’s dance in a ring! said the Sun. I’ll stand in the middle.",
+   "Saturn brought its ring, and the Earth brought the Moon by the hand.",
+   "They danced so well that they have never stopped.",
+   "And sometimes I, Wolmuti, go round with them.",
+   "Did you know? Saturn’s rings are made of pieces of ice and rock."
+  ],
+  "castle": [
+   "The king without a key",
+   "King Pancras had lost the key to his castle.",
+   "He knocked and knocked, but everyone was asleep, even the suits of armour.",
+   "He tried singing, and a hen looked out. He tried dancing, and a window giggled.",
+   "Then he tried saying please. And the door opened all by itself.",
+   "It was a very polite door.",
+   "Did you know? Many castles had a moat full of water around them."
+  ],
+  "dragon": [
+   "The bubble dragon",
+   "Puff-Puff was a dragon, but he could not breathe fire.",
+   "He blew as hard as he could, and out came soap bubbles.",
+   "The other dragons laughed, until a very hot day arrived.",
+   "Then Puff-Puff blew, and everyone had a bath in the foam.",
+   "Now, for the dragons, every Saturday is bubble day.",
+   "Did you know? Dragons live in fairy tales, but there is a big lizard called the Komodo dragon."
+  ],
+  "mushroom": [
+   "Pepper’s house",
+   "In a red mushroom lived Pepper, the tidiest gnome in the woods.",
+   "Every morning he polished the spots on his roof, one by one.",
+   "One night the wind blew a spot away, and a firefly came in through the hole.",
+   "Do stay, said Pepper, then I won’t need a lamp.",
+   "And now the missing spot is the prettiest window in the woods.",
+   "Did you know? Wild mushrooms are for looking at, not for eating, unless an expert has checked them."
+  ],
+  "train": [
+   "The curious little train",
+   "Tuft was a little train who wanted to see what was round the bend.",
+   "Round the first bend was a meadow, with three cows at the window.",
+   "Round the second was a bridge, and under it a whistling duck.",
+   "Round the third was his own home, with the light on.",
+   "What a lovely trip! said Tuft. Tomorrow I’ll do it backwards.",
+   "Did you know? The first trains ran on steam from boiling water."
+  ],
+  "tractor": [
+   "The tractor and the seed",
+   "Brum the tractor found a teeny tiny seed.",
+   "What will you be? he asked. But the seed was asleep.",
+   "Brum made it a bed of soil and sang: brum, brum, brum.",
+   "The rain came, the sun came, and up popped a leaf.",
+   "Then came a sunflower as tall as a house, and every morning it waves to Brum.",
+   "Did you know? Big wheels help a tractor not to sink in the mud."
+  ],
+  "balloon": [
+   "The hungry balloon",
+   "Cloudy was a hot-air balloon who wanted to taste the sky.",
+   "She tasted a white cloud: it was like cream.",
+   "She tasted a pink cloud: it was like strawberry.",
+   "Then she tasted a grey one and got the hiccups. Hic, hic, it rained!",
+   "Down below, the flowers opened wide and drank happily.",
+   "Did you know? The first passengers in a hot-air balloon were a sheep, a duck and a rooster."
+  ],
+  "blank": [
+   "The blank page",
+   "Hello, I’m Wolmuti! This page is all yours.",
+   "Once, a blank page thought it had nothing to say.",
+   "Then a child drew a little dot, and the dot became a sun.",
+   "Under the sun a house popped up, and in the house there was a party.",
+   "The page was not empty at all: it was waiting for you.",
+   "Did you know? Yellow and blue together make green. Try it with the paintbrush!"
+  ],
+  "dog": [
+   "The dog with the bone",
+   "Biscuit buried his bone and then forgot where. He dug up the whole garden and found three of my socks!",
+   "Did you know? A dog knows its friends by their smell."
+  ],
+  "lion": [
+   "The messy lion",
+   "King Lion lost his comb and his mane turned into a bush. A little bird made a nest in it, and he was so happy.",
+   "Did you know? You can hear a lion’s roar from very far away."
+  ],
+  "rabbit": [
+   "The rabbit and the carrot",
+   "Hoppy planted a carrot and sang to it every night. It grew so big that everyone ate it together.",
+   "Did you know? A happy rabbit makes big jumps in the air."
+  ],
+  "owl": [
+   "The wide-awake owl",
+   "The owl never sleeps at night. I once asked why, and he said: someone has to count the stars!",
+   "Did you know? An owl can turn its head almost all the way round."
+  ],
+  "bear": [
+   "The bear and the honey",
+   "Bruno the bear wanted a spoonful of honey. The bees said: bring us a flower first! He brought a hundred.",
+   "Did you know? In winter a bear sleeps for weeks and weeks."
+  ],
+  "frog": [
+   "The singing frog",
+   "Gina the frog sang ribbit under the moon. The whole pond clapped hands, even the fish, and fish have no hands!",
+   "Did you know? A baby frog is a tadpole with a tail."
+  ],
+  "giraffe": [
+   "The curious giraffe",
+   "Lily the giraffe always looked above the clouds. One day she saw me go by and kissed me on the nose.",
+   "Did you know? The giraffe is the tallest animal in the world."
+  ],
+  "penguin": [
+   "The penguin with the scarf",
+   "Pip the penguin had a cold neck. Grandma knitted a scarf so long that all his friends fitted inside.",
+   "Did you know? A penguin cannot fly, but it swims very well."
+  ],
+  "fish": [
+   "The stripy fish",
+   "A little fish wanted new stripes every day. The sea said: yours are lovely already. And he blew a bubble of joy.",
+   "Did you know? Fish sleep with their eyes open."
+  ],
+  "crab": [
+   "The dancing crab",
+   "Claws the crab could only dance sideways. So he invented the sideways dance, and now the whole beach does it.",
+   "Did you know? Many crabs walk sideways."
+  ],
+  "jellyfish": [
+   "The umbrella jellyfish",
+   "When it rains on the sea, the little fish hide under Brolly the jellyfish. She laughs, because they are all wet already!",
+   "Did you know? A jellyfish has no bones."
+  ],
+  "starfish": [
+   "The starfish",
+   "A star in the sky and a star in the sea say hello every night. One shines up high, the other waves five arms.",
+   "Did you know? A starfish that loses an arm can grow it back."
+  ],
+  "submarine": [
+   "The lemon submarine",
+   "I went down to the bottom of the sea in the submarine. An octopus knocked on the glass and asked: got any biscuits?",
+   "Did you know? A submarine looks above the water with a periscope."
+  ],
+  "astronaut": [
+   "The astronaut",
+   "An astronaut came to see me and brought a present: a little Moon stone. I gave her a big laugh.",
+   "Did you know? In space, astronauts float like balloons."
+  ],
+  "ufo": [
+   "The flying saucer",
+   "Zip was flying his saucer with shiny dots. He stopped over a meadow just to ask: which way to the ice cream?",
+   "Then he winked and was gone, quick as a thought."
+  ],
+  "robot": [
+   "The kind robot",
+   "Beep the robot could count to a million, but he could not hug. A little girl taught him in one second.",
+   "Now Beep has a light shaped like a heart."
+  ],
+  "moon": [
+   "The sleepy Moon",
+   "The Moon was yawning and could not sleep. The stars sang her a lullaby, and she became thin, so thin.",
+   "Did you know? The Moon goes round the Earth."
+  ],
+  "unicorn": [
+   "The unicorn and the rainbow",
+   "A unicorn found a rainbow with no colours. It touched it with its horn and said: your turn now, you choose!",
+   "And it became the most beautiful rainbow of all."
+  ],
+  "princess": [
+   "The explorer princess",
+   "Princess Violet had a crown and a pair of boots too. Every morning she went to discover a new path.",
+   "And she was always back in time for a snack."
+  ],
+  "ship": [
+   "The sailing ship",
+   "The captain was looking for an island, but his map was upside down. He reached his friends, and that was just the right place.",
+   "Did you know? The wind pushes a sailing ship along."
+  ],
+  "chest": [
+   "The treasure chest",
+   "I found a treasure chest at the end of the beach. Inside were coins, a pearl and a note: share with your friends!",
+   "And so I did."
+  ],
+  "wizard": [
+   "The dreamy wizard",
+   "Wizard Whiskers wanted to make a rabbit appear. A cake appeared! He shared it with the rabbit, who came later.",
+   "Abracadabra, and enjoy your meal."
+  ],
+  "gnomehouse": [
+   "The gnomes’ cottage",
+   "Seven gnomes live in this cottage, with only one pair of slippers. They wear them one day each.",
+   "At night, from the window, you hear soft little snores."
+  ],
+  "fairy": [
+   "The dream fairy",
+   "A fairy sprinkled stardust on the pillows. To everyone asleep she gave a dream with wings.",
+   "Maybe tonight she will visit you too."
+  ],
+  "car": [
+   "The red car",
+   "Pepper drove his car very slowly to greet everyone. Hello cat! Hello tree! Hello cloud!",
+   "He came last, but with a hundred new friends."
+  ],
+  "bus": [
+   "The jolly bus",
+   "You get on Gino’s bus singing. A dog got on at the first stop, a grandma at the second, and a whole band at the third!",
+   "And the bus danced round every bend."
+  ],
+  "firetruck": [
+   "The fire engine",
+   "A kitten had climbed the tallest tree. The firefighters came with their ladder, and she came down purring.",
+   "Well done firefighters, always ready to help."
+  ],
+  "plane": [
+   "The plane in the clouds",
+   "A plane tickled a cloud. The cloud laughed so much that it rained drops of lemonade.",
+   "Did you know? Wings help a plane stay in the air."
+  ],
+  "sailboat": [
+   "The sailing boat",
+   "The little boat was waiting for the wind. The wind came late, said sorry and pushed it to the horizon.",
+   "An orange fish kept it company."
+  ],
+  "helicopter": [
+   "The helicopter",
+   "Flap flap flap! Blueberry the helicopter can stay still in the sky like a dragonfly.",
+   "Once it stopped to let a butterfly go by."
+  ],
+  "bicycle": [
+   "The bicycle",
+   "I put a flower in the basket of my new bicycle. It lost a petal at every turn, and a meadow grew behind me!",
+   "Did you know? A helmet protects your head."
+  ],
+  "digger": [
+   "The digger",
+   "Rita the digger was digging a huge hole. Everyone asked: who is it for? She said: for planting an enormous tree!",
+   "Now the birds thank her every morning."
+  ],
+  "trex": [
+   "The tyrannosaurus",
+   "The tyrannosaurus had short arms and could not tie his shoes. His friends helped him, two knots each.",
+   "Did you know? His teeth were as long as bananas."
+  ],
+  "longneck": [
+   "The long-necked dinosaur",
+   "Longy Long ate the highest leaves and told everyone what the weather was like up there.",
+   "Did you know? Some dinosaurs were as long as three buses."
+  ],
+  "stego": [
+   "The stegosaurus",
+   "Stella the stegosaurus had lots of plates on her back. Her friends hung party lights on them.",
+   "Did you know? The stegosaurus only ate plants."
+  ],
+  "triceratops": [
+   "The triceratops",
+   "Three horns, three hats! Tito the triceratops changed them every day to make the little ones laugh.",
+   "Did you know? His name means three-horned face."
+  ],
+  "ptero": [
+   "The flying reptile",
+   "Terry flew over the mountains and brought the post. One letter only said: I love you.",
+   "Did you know? Pterosaurs flew with wings made of skin."
+  ],
+  "dinoegg": [
+   "The dinosaur egg",
+   "Crack! The egg opened and a green little face popped out. It said its first word: peekaboo!",
+   "Did you know? All dinosaurs hatched from eggs."
+  ],
+  "volcano": [
+   "The volcano",
+   "Bruno the volcano had hiccups. Hic! And out came a little cloud. He drank the whole pond and felt better.",
+   "Did you know? The very hot rock that comes out of a volcano is called lava."
+  ],
+  "cow": [
+   "The cow with the bell",
+   "Ding dong! Daisy rang her bell to wake the rooster, who was still asleep that morning.",
+   "Did you know? A cow spends many hours chewing grass."
+  ],
+  "pig": [
+   "The piglet in the mud",
+   "Rosie the piglet had a bath in the mud. Then a bath in the water. Then in the mud again!",
+   "Did you know? Mud keeps pigs cool."
+  ],
+  "chick": [
+   "The chick",
+   "Peep was so yellow that a sunflower said: hello, cousin! Since that day they enjoy the sun together.",
+   "Did you know? A chick breaks its shell with its beak."
+  ],
+  "sheep": [
+   "The woolly sheep",
+   "Cloudy the sheep fell asleep in the meadow. The wind thought she was a real cloud and blew on her nose. Achoo!",
+   "Did you know? Jumpers are made with wool."
+  ],
+  "duck": [
+   "The duck",
+   "Quacky the duck taught a paper boat to swim. They went round and round until evening.",
+   "Did you know? A duck’s feathers stay dry."
+  ],
+  "horse": [
+   "The horse",
+   "Windy the horse ran so fast that his shadow asked for a break. They stopped together and ate an apple.",
+   "Did you know? A horse can sleep standing up."
+  ],
+  "barn": [
+   "The farm",
+   "At the red farm, in the evening, everyone says goodnight. Moo! Baa! Oink! And then silence.",
+   "Only the owl stays awake to keep watch."
+  ],
+  "icecream": [
+   "The ice cream",
+   "An ice cream was afraid of the sun. A child said: don’t worry, I will eat you first! It was the sweetest ending in the world.",
+   "What is your favourite flavour?"
+  ],
+  "cake": [
+   "The birthday cake",
+   "Today is an ant’s birthday. Three candles, a thousand guests and a slice of cake as big as a crumb.",
+   "Blow hard and make a wish!"
+  ],
+  "cupcake": [
+   "The cupcake",
+   "The baker put the cherry on top and the cupcake smiled. Nobody wanted to eat it any more!",
+   "So he made another one, for a snack."
+  ],
+  "pizza": [
+   "The pizza",
+   "A slice of pizza dreamed of becoming a kite. It already had the right shape, it only needed a string.",
+   "A cheesy one, of course!"
+  ],
+  "apple": [
+   "The apple and the caterpillar",
+   "A caterpillar asked the apple: may I live here? The apple said: yes, but wipe your shoes.",
+   "There were so many shoes to wipe!"
+  ],
+  "fruit": [
+   "The fruit bowl",
+   "In the bowl the banana was the slide. The grapes came down laughing, one at a time.",
+   "Did you know? Every fruit has its own colours."
+  ],
+  "watermelon": [
+   "The watermelon",
+   "The watermelon always laughed and showed its seeds. A child planted them, and next summer the whole garden was laughing.",
+   "Did you know? A watermelon is almost all water."
+  ],
+  "sunflower": [
+   "The sunflower",
+   "Sunny the sunflower followed the sun all day. One evening he turned round and saw the moon. Oh, you are beautiful too!",
+   "Did you know? There are lots and lots of seeds in its centre."
+  ],
+  "bigtree": [
+   "The big tree",
+   "An old tree told stories to the birds. When it was tired, it dropped an apple: end of the chapter.",
+   "Did you know? A tree can live for hundreds of years."
+  ],
+  "ladybug": [
+   "The ladybird",
+   "The ladybird was counting her spots: one, two, three… She always lost count, because it tickled.",
+   "Did you know? A ladybird can fly too."
+  ],
+  "snail": [
+   "The snail",
+   "Slowy the snail left for the party on Monday. She arrived on Sunday, and it was just the right day.",
+   "Did you know? A snail always carries its house."
+  ],
+  "bee": [
+   "The bee",
+   "Buzz! Zoe the bee went from flower to flower and said thank you to each one. That is why her honey was the best.",
+   "Did you know? Bees help flowers make fruit."
+  ],
+  "cactus": [
+   "The cactus",
+   "The cactus wanted a hug, but it was prickly. A friend gave it a soft jumper, and they hugged all day long.",
+   "Did you know? A cactus keeps water inside."
+  ],
+  "birdhouse": [
+   "The bird house",
+   "A little blue bird found a house with a round door. By the bell it wrote: please whistle.",
+   "Since then every visit is a song."
+  ],
+  "gift": [
+   "The present",
+   "A mysterious parcel went tick tick. Was it a clock? A cricket? No, it was a hug that couldn’t wait to come out!",
+   "What would you put inside?"
+  ],
+  "balloons": [
+   "The balloons",
+   "Three balloons wanted to see the world. The bow held them tight and said: flying is better together!",
+   "And they waved to everyone from up high."
+  ],
+  "clown": [
+   "The clown",
+   "Dot the clown lost his red nose. He looked everywhere. It was on the face of a puppy, who was laughing!",
+   "So the circus had two clowns."
+  ],
+  "easteregg": [
+   "The Easter egg",
+   "A white egg wanted to dress up. It put on stripes, dots and zigzags, all together.",
+   "They found it at once in the grass: it was the jolliest."
+  ],
+  "pumpkin": [
+   "The smiling pumpkin",
+   "A pumpkin wanted to be scary, but it always burst out laughing. Boo! Ha ha ha!",
+   "It became the friendliest lantern in town."
+  ],
+  "snowman": [
+   "The snowman",
+   "Frosty-toes the snowman had a carrot for a nose. A rabbit kept looking at it. Someone brought another one, and they became friends.",
+   "Did you know? Snowflakes have six points."
+  ],
+  "xmastree": [
+   "The Christmas tree",
+   "The little tree was small and thought nobody could see it. Then the lights came on, and even the stars came to look.",
+   "Which bauble will you colour first?"
+  ],
+  "teddy": [
+   "The teddy bear",
+   "Softy the teddy guards your dreams. If a bad dream comes, he tickles it and it runs away.",
+   "Goodnight, teddy."
+  ],
+  "puppet": [
+   "The doll",
+   "Lina the doll had a tea party for all the toys. The robot brought bolts, she brought biscuits.",
+   "Guess which ones went first!"
+  ],
+  "ball": [
+   "The ball",
+   "The ball bounced so high that it reached me in space. I sent it back down with a curl of wind.",
+   "If it lands near you, that’s me saying hello!"
+  ],
+  "kite": [
+   "The kite",
+   "The kite was doing somersaults in the sky. A sparrow asked: will you teach me? And they did them together.",
+   "Did you know? A kite needs the wind."
+  ],
+  "drum": [
+   "The drum",
+   "Boom boom boom! The drum wanted to wake the sun. The sun came dancing, and that day lasted a little longer.",
+   "Clap with me: one, two, three!"
+  ],
+  "guitar": [
+   "The guitar",
+   "A guitar only sang happy songs. One evening it tried a lullaby, and it fell asleep too.",
+   "Did you know? The strings shake and make the music."
+  ],
+  "blocks": [
+   "The building blocks",
+   "I built a castle with six blocks. It fell down, so I built a train. It fell down, so I built a dragon!",
+   "With blocks you can never go wrong."
+  ]
+ }
+}

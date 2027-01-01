@@ -1,0 +1,656 @@
+{
+ "name": "Português",
+ "title": "Wolmuti brinca com as cores",
+ "h1": [
+  "Wolmuti",
+  "brinca com as cores"
+ ],
+ "play": "Colorir",
+ "age": "A partir dos 3 anos",
+ "lead": "Escolhe um desenho branco, pega nas cores e ouve as histórias do Wolmuti.",
+ "choose": "O que vamos colorir?",
+ "home": "Início",
+ "back": "Voltar aos desenhos",
+ "grown": "Para os adultos",
+ "close": "Fechar",
+ "done": "já começado",
+ "themes": {
+  "animals": "Animais",
+  "sea": "Mar",
+  "space": "Espaço",
+  "tales": "Contos",
+  "wheels": "Em viagem",
+  "dinos": "Dinossauros",
+  "farm": "Quinta",
+  "yummy": "Coisas boas",
+  "garden": "Jardim",
+  "party": "Festas",
+  "toys": "Brinquedos",
+  "free": "Folha livre"
+ },
+ "tools": {
+  "pencil": "Lápis",
+  "crayon": "Lápis de cera",
+  "marker": "Marcador",
+  "brush": "Pincel",
+  "glitter": "Brilhantes",
+  "stamp": "Carimbos",
+  "fill": "Balde de tinta",
+  "rubber": "Borracha"
+ },
+ "stamps": {
+  "star": "Estrela",
+  "heart": "Coração",
+  "flower": "Flor",
+  "paw": "Patinha",
+  "drop": "Gota"
+ },
+ "colors": [
+  "vermelho",
+  "cor de laranja",
+  "amarelo",
+  "verde-claro",
+  "verde",
+  "turquesa",
+  "azul-claro",
+  "azul",
+  "roxo",
+  "lilás",
+  "cor-de-rosa",
+  "fúcsia",
+  "pêssego",
+  "castanho",
+  "cinzento",
+  "preto",
+  "branco",
+  "arco-íris"
+ ],
+ "colorBar": "Cores",
+ "toolBar": "Formas de colorir",
+ "size": "Tamanho",
+ "sizes": [
+  "pequeno",
+  "médio",
+  "grande"
+ ],
+ "undo": "Anular",
+ "redo": "Refazer",
+ "save": "Guardar",
+ "clear": "Recomeçar",
+ "clearAsk": "Queres uma folha branca?",
+ "clearInfo": "O desenho colorido é apagado. Ainda o podes recuperar com «Anular» enquanto ficares aqui.",
+ "yes": "Sim, apagar",
+ "no": "Não, fico com ele",
+ "saveInfo": "Mantém o dedo sobre o desenho e escolhe guardá-lo nas fotografias. No computador, usa o botão direito.",
+ "download": "Descarregar o desenho",
+ "saveAlt": "O desenho colorido",
+ "pause": "Parar a história",
+ "resume": "Continuar a história",
+ "next": "Outra história",
+ "paper": "Folha para colorir: {name}. Com o teclado, move-te com as setas e carrega em Espaço para pousar ou levantar a cor.",
+ "music": "Música",
+ "voice": "Voz do Wolmuti",
+ "sounds": "Sons",
+ "inside": "Ficar dentro das linhas",
+ "insideInfo": "A cor não sai da parte tocada. Desliga para colorir em todo o lado.",
+ "noVoice": "Este dispositivo não tem uma voz portuguesa: as histórias leem-se no balão.",
+ "settings": "Definições",
+ "language": "Idioma",
+ "manual": "Manual",
+ "legal": "Licença e novidades",
+ "bug": "Assistência",
+ "man": [
+  [
+   "Escolher",
+   "Toca num tema e depois num desenho. Os desenhos já começados ficam como os deixaste."
+  ],
+  [
+   "Colorir",
+   "Escolhe uma cor e uma forma de colorir e passa o dedo na folha. O balde enche uma parte com um toque."
+  ],
+  [
+   "Dentro das linhas",
+   "A cor fica na parte tocada. Desliga-se nas Definições."
+  ],
+  [
+   "As histórias",
+   "O Wolmuti conta histórias enquanto se colore. Podes pará-lo ou pedir outra."
+  ],
+  [
+   "Teclado",
+   "Com a folha escolhida, as setas movem a cor e Espaço pousa-a ou levanta-a. Ctrl+Z anula."
+  ],
+  [
+   "Os desenhos",
+   "Guardam-se sozinhos neste dispositivo e não saem daqui. Para teres um nas fotografias, usa «Guardar»."
+  ]
+ ],
+ "newsTitle": "Novidades da versão 0.1.0-beta.1",
+ "news": "Primeira versão de teste: 89 desenhos em 11 temas, folha livre, 8 formas de colorir, uma história para cada desenho, música original e cinco línguas.",
+ "info": "Idade recomendada: a partir dos 3 anos, com um adulto por perto. Sem publicidade, sem compras, sem recolha de dados. Imaginado por nós, realizado com IA: código, desenhos, histórias e música.",
+ "parts": "Componentes",
+ "partsInfo": "Tipos de letra Montserrat e Inter, com licença SIL Open Font License 1.1. O resto é original.",
+ "licence": "Licença de utilização",
+ "ofl": "Texto da licença dos tipos de letra",
+ "bugInfo": "Escreve para support@wolmuti.com e junta estas linhas. Nada é enviado sozinho: és tu que lês e envias.",
+ "copy": "Copiar as linhas",
+ "copied": "Copiado.",
+ "mail": "Escrever um email",
+ "site": "Ir para o site",
+ "stories": {
+  "cat": [
+   "Migalha e a lua",
+   "Era uma vez o Migalha, um gato que queria apanhar a lua.",
+   "Uma noite viu um novelo muito redondo. Cá está ela, disse, caiu!",
+   "Correu atrás dele por baixo da cama, por cima do sofá e atrás da porta.",
+   "O fio girava, girava, e o Migalha ficou preso num laço.",
+   "Então desatou a rir, e à janela a lua riu também.",
+   "Sabias? Os gatos dormem mais de doze horas por dia."
+  ],
+  "elephant": [
+   "O espirro da Nina",
+   "A elefantinha Nina tinha uma constipação do tamanho dela.",
+   "Atchim! E voou o chapéu da girafa.",
+   "Atchim! E voou também o do macaco.",
+   "Os amigos deram-lhe um cachecol muito, muito comprido, só para a tromba.",
+   "A Nina ficou boa, e agora a tromba só sopra bolas de sabão.",
+   "Sabias? O elefante suga a água com a tromba e depois deita-a na boca."
+  ],
+  "butterfly": [
+   "A borboleta branca",
+   "Uma manhã, a borboleta Lilla acordou toda branca.",
+   "Pediu um pouco de vermelho à papoila, e a papoila disse que sim.",
+   "Pediu um pouco de azul ao céu e um pouco de amarelo ao sol.",
+   "As suas asas tornaram-se um arco-íris.",
+   "Desde então, quando voa, faz cócegas às flores para dizer obrigada.",
+   "Sabias? As borboletas sentem os sabores com as patas."
+  ],
+  "whale": [
+   "A baleia cantora",
+   "A baleia Onda cantava tão bem que os barcos dançavam.",
+   "Um dia perdeu a voz. O mar ficou muito caladinho.",
+   "Um peixinho trouxe-lhe um chá de algas, com muito mel.",
+   "A Onda fez um gargarejo enorme, e choveu em toda a praia.",
+   "Depois cantou a canção de embalar mais longa do mundo.",
+   "Sabias? A baleia-azul é o maior animal que existe."
+  ],
+  "octopus": [
+   "As luvas do Otto",
+   "O polvo Otto tinha oito braços e nem uma luva.",
+   "A avó estrela-do-mar fez-lhe uma vermelha, uma azul, uma amarela…",
+   "Mas, quando chegou à oitava, a primeira já estava perdida!",
+   "O Otto procurou por todo o lado. Um caranguejo usava-a como chapéu.",
+   "Ficava-lhe tão bem que o Otto lha ofereceu.",
+   "Sabias? O polvo tem três corações."
+  ],
+  "turtle": [
+   "A festa no fundo do mar",
+   "A tartaruga Lina partiu para a festa com muita, muita calma.",
+   "Pelo caminho cumprimentou cada peixe, cada concha e cada bolha.",
+   "Quando chegou, a festa tinha acabado. Oh, que pena!",
+   "Mas todos os que ela tinha cumprimentado vieram atrás dela.",
+   "E assim a festa recomeçou, ainda mais bonita.",
+   "Sabias? As tartarugas marinhas nascem na praia, de um ovo."
+  ],
+  "rocket": [
+   "O foguetão e o escuro",
+   "O Pim era um pequeno foguetão que tinha um bocadinho de medo do escuro.",
+   "Subiu, subiu, acima das nuvens, de olhos fechados.",
+   "Depois abriu um, e viu uma estrelinha a dizer-lhe adeus.",
+   "Abriu o outro, e viu mil estrelas acesas só para ele.",
+   "O escuro, pensou o Pim, serve para as estrelas brilharem.",
+   "Sabias? No espaço, os astronautas dormem presos para não saírem a flutuar."
+  ],
+  "alien": [
+   "Zizi procura um olá",
+   "Zizi tinha três olhos, duas antenas e nenhuma palavra.",
+   "Veio à Terra procurar uma bonita para levar para casa.",
+   "Experimentou ão-ão, e respondeu um cão. Experimentou miau, e veio um gato.",
+   "Depois encontrou uma criança, que levantou a mão e disse: olá!",
+   "Zizi guardou-a no bolso, e agora no seu planeta todos se cumprimentam.",
+   "Sabias? Ainda ninguém encontrou um extraterrestre, mas os cientistas andam à procura."
+  ],
+  "planets": [
+   "A roda dos planetas",
+   "Antigamente os planetas estavam parados e aborreciam-se muito.",
+   "Vamos fazer uma roda! disse o Sol. Eu fico no meio.",
+   "Saturno trouxe o seu anel, e a Terra trouxe a Lua pela mão.",
+   "Giraram tão bem que nunca mais pararam.",
+   "E eu, Wolmuti, às vezes giro com eles.",
+   "Sabias? Os anéis de Saturno são feitos de pedaços de gelo e de rocha."
+  ],
+  "castle": [
+   "O rei sem chave",
+   "O rei Pancrácio tinha perdido a chave do castelo.",
+   "Bateu com força, mas lá dentro todos dormiam, até as armaduras.",
+   "Tentou cantar, e apareceu uma galinha. Tentou dançar, e uma janela riu-se.",
+   "Depois tentou dizer: por favor. E a porta abriu-se sozinha.",
+   "Era uma porta muito bem-educada.",
+   "Sabias? Muitos castelos tinham à volta um fosso cheio de água."
+  ],
+  "dragon": [
+   "O dragão das bolhas",
+   "O Fuminho era um dragão, mas não sabia deitar fogo.",
+   "Soprava com muita força, e da boca saíam bolas de sabão.",
+   "Os outros dragões riam-se, até que chegou um dia de muito calor.",
+   "Então o Fuminho soprou, e todos tomaram banho na espuma.",
+   "Agora, para os dragões, sábado é o dia das bolhas.",
+   "Sabias? Os dragões vivem nos contos, mas existe um grande lagarto chamado dragão-de-komodo."
+  ],
+  "mushroom": [
+   "A casa do Pimenta",
+   "Num cogumelo vermelho vivia o Pimenta, o gnomo mais arrumado do bosque.",
+   "Todas as manhãs polia as pintas do telhado, uma a uma.",
+   "Uma noite o vento levou uma, e pelo buraco entrou um pirilampo.",
+   "Fica à vontade, disse o Pimenta, assim não preciso de candeeiro.",
+   "Desde então, a pinta que falta é a janela mais bonita do bosque.",
+   "Sabias? Os cogumelos do bosque são para ver e não para comer, se um perito não os verificou."
+  ],
+  "train": [
+   "O comboio curioso",
+   "O Tufo era um comboio pequeno que queria ver o que há depois da curva.",
+   "Depois da primeira curva havia um prado, com três vacas à janela.",
+   "Depois da segunda havia uma ponte, e por baixo um pato a assobiar.",
+   "Depois da terceira estava a sua casa, com a luz acesa.",
+   "Que belo passeio! disse o Tufo. Amanhã faço-o ao contrário.",
+   "Sabias? Os primeiros comboios andavam com o vapor da água a ferver."
+  ],
+  "tractor": [
+   "O trator e a semente",
+   "O trator Brum encontrou uma semente muito pequenina.",
+   "O que vais ser? perguntou-lhe. Mas a semente dormia.",
+   "O Brum fez-lhe uma cama de terra e cantou-lhe: brum, brum, brum.",
+   "Passou a chuva, passou o sol, e espreitou uma folha.",
+   "Depois um girassol, alto como uma casa, que todas as manhãs cumprimenta o Brum.",
+   "Sabias? As rodas grandes ajudam o trator a não se afundar na lama."
+  ],
+  "balloon": [
+   "O balão guloso",
+   "O Nuvem era um balão de ar quente que queria provar o céu.",
+   "Provou uma nuvem branca: sabia a natas.",
+   "Provou uma nuvem cor-de-rosa: sabia a morango.",
+   "Depois provou uma cinzenta e ficou com soluços. Hic, hic, choveu!",
+   "Lá em baixo, as flores abriram a boca e beberam, contentes.",
+   "Sabias? Os primeiros passageiros de um balão de ar quente foram uma ovelha, um pato e um galo."
+  ],
+  "blank": [
+   "A folha branca",
+   "Olá, sou o Wolmuti! Esta folha é toda tua.",
+   "Uma vez, uma folha branca pensava que não tinha nada para dizer.",
+   "Depois uma criança fez nela um pontinho, e o pontinho tornou-se um sol.",
+   "Por baixo do sol nasceu uma casa, e na casa uma festa.",
+   "A folha branca não estava vazia: estava à tua espera.",
+   "Sabias? O amarelo e o azul juntos fazem verde. Experimenta com o pincel!"
+  ],
+  "dog": [
+   "O cão com o osso",
+   "O Biscoito enterrou o osso e depois esqueceu-se onde. Escavou o jardim todo e encontrou três meias minhas!",
+   "Sabias? Um cão reconhece os amigos pelo cheiro."
+  ],
+  "lion": [
+   "O leão despenteado",
+   "O Rei Leão perdeu o pente e a juba virou um arbusto. Um passarinho fez lá o ninho, e ele ficou felicíssimo.",
+   "Sabias? O rugido do leão ouve-se de muito longe."
+  ],
+  "rabbit": [
+   "O coelho e a cenoura",
+   "O Saltinho plantou uma cenoura e cantou-lhe uma canção todas as noites. Cresceu tanto que todos a comeram juntos.",
+   "Sabias? Quando está contente, o coelho dá grandes saltos no ar."
+  ],
+  "owl": [
+   "O mocho bem acordado",
+   "O mocho nunca dorme de noite. Um dia perguntei-lhe porquê, e ele disse: alguém tem de contar as estrelas!",
+   "Sabias? O mocho vira a cabeça quase toda para trás."
+  ],
+  "bear": [
+   "O urso e o mel",
+   "O urso Bruno queria uma colher de mel. As abelhas disseram: primeiro traz uma flor! Ele trouxe cem.",
+   "Sabias? No inverno o urso dorme semanas e semanas."
+  ],
+  "frog": [
+   "A rã cantora",
+   "A rã Gina cantava cro cro ao luar. O charco inteiro batia palmas, até os peixes, que não têm mãos!",
+   "Sabias? Em pequena, a rã é um girino com cauda."
+  ],
+  "giraffe": [
+   "A girafa curiosa",
+   "A girafa Lila espreitava sempre por cima das nuvens. Um dia viu-me passar e deu-me um beijo no nariz.",
+   "Sabias? A girafa é o animal mais alto do mundo."
+  ],
+  "penguin": [
+   "O pinguim com cachecol",
+   "O pinguim Pino tinha frio no pescoço. A avó fez-lhe um cachecol tão comprido que cabiam lá todos os amigos.",
+   "Sabias? O pinguim não voa, mas nada muito bem."
+  ],
+  "fish": [
+   "O peixe às riscas",
+   "Um peixinho queria riscas novas todos os dias. O mar disse-lhe: as tuas já são lindas. E ele fez uma bolha de alegria.",
+   "Sabias? Os peixes dormem de olhos abertos."
+  ],
+  "crab": [
+   "O caranguejo bailarino",
+   "O caranguejo Pinças só sabia dançar de lado. Inventou a dança de lado, e agora toda a praia a dança.",
+   "Sabias? Muitos caranguejos andam de lado."
+  ],
+  "jellyfish": [
+   "A medusa guarda-chuva",
+   "Quando chove no mar, os peixinhos abrigam-se debaixo da medusa Sombrinha. Ela ri-se, porque já estão todos molhados!",
+   "Sabias? A medusa não tem ossos."
+  ],
+  "starfish": [
+   "A estrela-do-mar",
+   "Uma estrela do céu e uma estrela do mar cumprimentam-se todas as noites. Uma brilha lá no alto, a outra acena com cinco braços.",
+   "Sabias? Se perder um braço, a estrela-do-mar pode fazê-lo crescer de novo."
+  ],
+  "submarine": [
+   "O submarino cor de limão",
+   "Desci ao fundo do mar no submarino. Um polvo bateu no vidro e perguntou: tens bolachas?",
+   "Sabias? O submarino espreita fora de água com o periscópio."
+  ],
+  "astronaut": [
+   "A astronauta",
+   "Uma astronauta veio visitar-me e trouxe um presente: uma pedrinha da Lua. Eu dei-lhe uma gargalhada.",
+   "Sabias? No espaço, os astronautas flutuam como balões."
+  ],
+  "ufo": [
+   "O disco voador",
+   "O Zip voava no seu disco de pintas brilhantes. Parou sobre um prado só para perguntar: onde é que há gelados?",
+   "Depois piscou o olho e desapareceu, rápido como um pensamento."
+  ],
+  "robot": [
+   "O robô gentil",
+   "O robô Bip sabia contar até um milhão, mas não sabia abraçar. Uma menina ensinou-lhe num segundo.",
+   "Agora o Bip tem uma luz em forma de coração."
+  ],
+  "moon": [
+   "A Lua com sono",
+   "A Lua bocejava e não conseguia dormir. As estrelas cantaram-lhe uma canção de embalar, e ela ficou fininha, fininha.",
+   "Sabias? A Lua gira à volta da Terra."
+  ],
+  "unicorn": [
+   "O unicórnio e o arco-íris",
+   "Um unicórnio encontrou um arco-íris sem cores. Tocou-lhe com o chifre e disse: agora é a tua vez, escolhe!",
+   "E ficou o arco-íris mais bonito de todos."
+  ],
+  "princess": [
+   "A princesa exploradora",
+   "A princesa Violeta tinha uma coroa e também umas botas. Todas as manhãs descobria um caminho novo.",
+   "E voltava sempre a tempo do lanche."
+  ],
+  "ship": [
+   "O veleiro",
+   "O capitão procurava uma ilha, mas tinha o mapa ao contrário. Chegou a casa dos amigos, e era mesmo o sítio certo.",
+   "Sabias? O veleiro avança empurrado pelo vento."
+  ],
+  "chest": [
+   "O baú do tesouro",
+   "Encontrei um baú no fim da praia. Lá dentro havia moedas, uma pérola e um bilhete: partilha com os amigos!",
+   "E foi o que fiz."
+  ],
+  "wizard": [
+   "O mago distraído",
+   "O mago Barbicha queria fazer aparecer um coelho. Apareceu um bolo! Comeu-o com o coelho, que chegou mais tarde.",
+   "Abracadabra, e bom apetite."
+  ],
+  "gnomehouse": [
+   "A casinha dos gnomos",
+   "Nesta casinha vivem sete gnomos, com um só par de pantufas. Usam-nas um dia cada um.",
+   "À noite, pela janela, ouve-se ressonar baixinho."
+  ],
+  "fairy": [
+   "A fada dos sonhos",
+   "Uma fada espalhava pó de estrelas nas almofadas. A quem dormia oferecia um sonho com asas.",
+   "Talvez esta noite também passe por aí."
+  ],
+  "car": [
+   "O carro vermelho",
+   "O Pepe conduzia muito devagar para cumprimentar todos. Olá gato! Olá árvore! Olá nuvem!",
+   "Chegou em último, mas com cem amigos novos."
+  ],
+  "bus": [
+   "O autocarro alegre",
+   "No autocarro do Gino entra-se a cantar. Na primeira paragem entrou um cão, na segunda uma avó, na terceira uma banda inteira!",
+   "E o autocarro dançava em cada curva."
+  ],
+  "firetruck": [
+   "O camião dos bombeiros",
+   "Uma gatinha tinha subido à árvore mais alta. Os bombeiros vieram com a escada, e ela desceu a ronronar.",
+   "Muito bem, bombeiros, sempre prontos a ajudar."
+  ],
+  "plane": [
+   "O avião nas nuvens",
+   "Um avião fez cócegas a uma nuvem. A nuvem riu-se tanto que choveram gotas de limonada.",
+   "Sabias? As asas ajudam o avião a ficar no ar."
+  ],
+  "sailboat": [
+   "O barquinho à vela",
+   "O barquinho esperava o vento. O vento chegou atrasado, pediu desculpa e empurrou-o até ao horizonte.",
+   "Um peixe cor de laranja fez-lhe companhia."
+  ],
+  "helicopter": [
+   "O helicóptero",
+   "Flap flap flap! O helicóptero Mirtilo consegue ficar parado no céu como uma libelinha.",
+   "Uma vez parou para deixar passar uma borboleta."
+  ],
+  "bicycle": [
+   "A bicicleta",
+   "Pus uma flor no cesto da minha bicicleta nova. Perdia uma pétala a cada volta, e atrás de mim nascia um prado!",
+   "Sabias? O capacete protege a cabeça."
+  ],
+  "digger": [
+   "A escavadora",
+   "A escavadora Rita fazia um buraco enorme. Para quem é? Ela respondeu: para plantar uma árvore gigante!",
+   "Agora os passarinhos agradecem-lhe todas as manhãs."
+  ],
+  "trex": [
+   "O tiranossauro",
+   "O tiranossauro tinha os braços curtos e não conseguia apertar os sapatos. Os amigos ajudaram-no, dois nós cada um.",
+   "Sabias? Os dentes dele eram compridos como bananas."
+  ],
+  "longneck": [
+   "O dinossauro de pescoço comprido",
+   "O Longo-Longo comia as folhas mais altas e contava a todos que tempo fazia lá em cima.",
+   "Sabias? Alguns dinossauros eram compridos como três autocarros."
+  ],
+  "stego": [
+   "O estegossauro",
+   "A Stella tinha muitas placas nas costas. Os amigos penduravam lá as luzinhas da festa.",
+   "Sabias? O estegossauro só comia plantas."
+  ],
+  "triceratops": [
+   "O tricerátopo",
+   "Três chifres, três chapéus! O Tito trocava-os todos os dias para fazer rir os mais pequenos.",
+   "Sabias? O nome dele quer dizer cara com três chifres."
+  ],
+  "ptero": [
+   "O réptil voador",
+   "O Pterino voava sobre as montanhas e levava o correio. Uma carta dizia apenas: gosto muito de ti.",
+   "Sabias? Os pterossauros voavam com asas de pele."
+  ],
+  "dinoegg": [
+   "O ovo de dinossauro",
+   "Crac! O ovo abriu-se e apareceu um focinho verde. Disse a primeira palavra: cucu!",
+   "Sabias? Todos os dinossauros nasciam de ovos."
+  ],
+  "volcano": [
+   "O vulcão",
+   "O vulcão Bruno tinha soluços. Hic! E saía uma nuvenzinha. Bebeu o lago todo e passou-lhe.",
+   "Sabias? A rocha muito quente que sai do vulcão chama-se lava."
+  ],
+  "cow": [
+   "A vaca com o sino",
+   "Dlim dlão! A Margarida tocava o sino para acordar o galo, que nessa manhã ainda dormia.",
+   "Sabias? A vaca passa muitas horas a mastigar erva."
+  ],
+  "pig": [
+   "O porquinho na lama",
+   "O porquinho Rosa tomou banho na lama. Depois tomou banho na água. Depois outra vez na lama!",
+   "Sabias? A lama mantém o porco fresco."
+  ],
+  "chick": [
+   "O pintainho",
+   "O Piu era tão amarelo que um girassol lhe disse: olá, primo! Desde então apanham sol juntos.",
+   "Sabias? O pintainho parte a casca com o bico."
+  ],
+  "sheep": [
+   "A ovelha de lã",
+   "A ovelha Nuvem adormeceu no prado. O vento pensou que era uma nuvem verdadeira e soprou-lhe no nariz. Atchim!",
+   "Sabias? Com a lã fazem-se camisolas."
+  ],
+  "duck": [
+   "O pato",
+   "O pato Quá-Quá ensinou um barquinho de papel a nadar. Andaram às voltas até ser noite.",
+   "Sabias? As penas do pato não se molham."
+  ],
+  "horse": [
+   "O cavalo",
+   "O cavalo Vento corria tão depressa que a sombra pediu uma pausa. Pararam juntos para comer uma maçã.",
+   "Sabias? O cavalo pode dormir de pé."
+  ],
+  "barn": [
+   "A quinta",
+   "Na quinta vermelha, à noite, todos dizem boa noite. Muu! Mé! Oinc! E depois silêncio.",
+   "Só o mocho fica acordado a fazer de guarda."
+  ],
+  "icecream": [
+   "O gelado",
+   "Um gelado tinha medo do sol. Uma criança disse-lhe: calma, eu como-te antes! Foi o fim mais doce do mundo.",
+   "Qual é o teu sabor preferido?"
+  ],
+  "cake": [
+   "O bolo de anos",
+   "Hoje uma formiga faz anos. Três velas, mil convidados e uma fatia do tamanho de uma migalha.",
+   "Sopra com força e pede um desejo!"
+  ],
+  "cupcake": [
+   "O bolinho",
+   "O pasteleiro pôs a cereja em cima e o bolinho sorriu. Já ninguém o queria comer!",
+   "Então fez outro, para o lanche."
+  ],
+  "pizza": [
+   "A pizza",
+   "Uma fatia de pizza sonhava ser um papagaio de papel. Já tinha a forma certa, só lhe faltava o fio.",
+   "De queijo, claro!"
+  ],
+  "apple": [
+   "A maçã e a lagarta",
+   "Uma lagarta perguntou à maçã: posso morar aqui? A maçã disse: sim, mas limpa os sapatos.",
+   "Eram tantos para limpar!"
+  ],
+  "fruit": [
+   "A taça de fruta",
+   "Na taça, a banana servia de escorrega. As uvas desciam a rir, uma de cada vez.",
+   "Sabias? Cada fruto tem as suas cores."
+  ],
+  "watermelon": [
+   "A melancia",
+   "A melancia ria sempre e mostrava as sementes. Uma criança plantou-as, e no verão seguinte toda a horta se ria.",
+   "Sabias? A melancia é quase toda água."
+  ],
+  "sunflower": [
+   "O girassol",
+   "O girassol Amarelinho seguia o sol o dia todo. Uma noite virou-se e viu a lua. Oh, tu também és linda!",
+   "Sabias? No centro dele há imensas sementes."
+  ],
+  "bigtree": [
+   "A grande árvore",
+   "Uma árvore velhinha contava histórias aos passarinhos. Quando se cansava, deixava cair uma maçã: fim do capítulo.",
+   "Sabias? Uma árvore pode viver centenas de anos."
+  ],
+  "ladybug": [
+   "A joaninha",
+   "A joaninha contava as suas pintas: uma, duas, três… Perdia sempre a conta, porque fazia cócegas.",
+   "Sabias? A joaninha também sabe voar."
+  ],
+  "snail": [
+   "O caracol",
+   "O caracol Lento partiu para a festa na segunda-feira. Chegou no domingo, e era mesmo o dia certo.",
+   "Sabias? O caracol leva sempre a casa consigo."
+  ],
+  "bee": [
+   "A abelha",
+   "Bzz! A abelha Zoe ia de flor em flor e dizia obrigada a cada uma. Por isso o mel dela era o melhor.",
+   "Sabias? As abelhas ajudam as flores a dar frutos."
+  ],
+  "cactus": [
+   "O cato",
+   "O cato queria um abraço, mas picava. Um amigo vestiu-lhe uma camisola fofa, e abraçaram-se o dia todo.",
+   "Sabias? O cato guarda a água dentro de si."
+  ],
+  "birdhouse": [
+   "A casinha dos pássaros",
+   "Um pássaro azul encontrou uma casa com a porta redonda. Na campainha escreveu: assobiar, por favor.",
+   "Desde então cada visita é uma canção."
+  ],
+  "gift": [
+   "O presente",
+   "Um embrulho misterioso fazia tic tic. Um relógio? Um grilo? Não, era um abraço cheio de pressa de sair!",
+   "O que é que tu lá punhas?"
+  ],
+  "balloons": [
+   "Os balões",
+   "Três balões queriam ver o mundo. O laço segurava-os bem e dizia: juntos voa-se melhor!",
+   "E acenaram a todos lá do alto."
+  ],
+  "clown": [
+   "O palhaço",
+   "O Bolinha perdeu o nariz vermelho. Procurou-o por todo o lado. Estava na cara de um cãozinho, que se ria!",
+   "E assim o circo teve dois palhaços."
+  ],
+  "easteregg": [
+   "O ovo da Páscoa",
+   "Um ovo branco queria vestir-se para a festa. Pôs riscas, pintas e ziguezagues, tudo ao mesmo tempo.",
+   "Na relva encontraram-no logo: era o mais alegre."
+  ],
+  "pumpkin": [
+   "A abóbora sorridente",
+   "Uma abóbora queria meter medo, mas desatava sempre a rir. Buu! Ah ah ah!",
+   "Ficou a lanterna mais simpática da terra."
+  ],
+  "snowman": [
+   "O boneco de neve",
+   "O boneco Floquinho tinha uma cenoura no nariz. Um coelho olhava sempre para ela. Trouxeram outra, e ficaram amigos.",
+   "Sabias? Os flocos de neve têm seis pontas."
+  ],
+  "xmastree": [
+   "A árvore de Natal",
+   "A arvorezinha achava que ninguém a via. Depois acenderam-se as luzes, e até as estrelas vieram espreitar.",
+   "Que bola vais pintar primeiro?"
+  ],
+  "teddy": [
+   "O ursinho de peluche",
+   "O ursinho Fofo guarda os teus sonhos. Se chega um sonho mau, faz-lhe cócegas e ele foge.",
+   "Boa noite, ursinho."
+  ],
+  "puppet": [
+   "A boneca",
+   "A boneca Lina deu um chá para todos os brinquedos. O robô trouxe parafusos, ela trouxe bolachas.",
+   "Adivinha o que acabou primeiro!"
+  ],
+  "ball": [
+   "A bola",
+   "A bola saltou tão alto que chegou a mim no espaço. Mandei-a de volta com um caracol de vento.",
+   "Se cair perto de ti, é o meu olá!"
+  ],
+  "kite": [
+   "O papagaio de papel",
+   "O papagaio dava cambalhotas no céu. Um pardal perguntou: ensinas-me? E deram cambalhotas os dois.",
+   "Sabias? O papagaio precisa de vento."
+  ],
+  "drum": [
+   "O tambor",
+   "Bum bum bum! O tambor queria acordar o sol. O sol chegou a dançar, e esse dia durou um bocadinho mais.",
+   "Bate palmas comigo: um, dois, três!"
+  ],
+  "guitar": [
+   "A guitarra",
+   "Uma guitarra só cantava canções felizes. Uma noite experimentou uma canção de embalar, e adormeceu também.",
+   "Sabias? As cordas vibram e fazem a música."
+  ],
+  "blocks": [
+   "Os cubos",
+   "Com seis cubos fiz um castelo. Caiu, e então fiz um comboio. Caiu, e então fiz um dragão!",
+   "Com os cubos nunca se erra."
+  ]
+ }
+}

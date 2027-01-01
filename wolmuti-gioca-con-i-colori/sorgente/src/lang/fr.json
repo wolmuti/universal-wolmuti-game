@@ -1,0 +1,656 @@
+{
+ "name": "Français",
+ "title": "Wolmuti joue avec les couleurs",
+ "h1": [
+  "Wolmuti",
+  "joue avec les couleurs"
+ ],
+ "play": "Colorier",
+ "age": "Dès 3 ans",
+ "lead": "Choisis un dessin blanc, prends tes couleurs et écoute les histoires de Wolmuti.",
+ "choose": "Qu’est-ce qu’on colorie ?",
+ "home": "Accueil",
+ "back": "Retour aux dessins",
+ "grown": "Pour les grands",
+ "close": "Fermer",
+ "done": "déjà commencé",
+ "themes": {
+  "animals": "Animaux",
+  "sea": "Mer",
+  "space": "Espace",
+  "tales": "Contes",
+  "wheels": "En voyage",
+  "dinos": "Dinosaures",
+  "farm": "Ferme",
+  "yummy": "Gourmandises",
+  "garden": "Jardin",
+  "party": "Fêtes",
+  "toys": "Jouets",
+  "free": "Feuille libre"
+ },
+ "tools": {
+  "pencil": "Crayon",
+  "crayon": "Pastel",
+  "marker": "Feutre",
+  "brush": "Pinceau",
+  "glitter": "Paillettes",
+  "stamp": "Tampons",
+  "fill": "Pot de peinture",
+  "rubber": "Gomme"
+ },
+ "stamps": {
+  "star": "Étoile",
+  "heart": "Cœur",
+  "flower": "Fleur",
+  "paw": "Patte",
+  "drop": "Goutte"
+ },
+ "colors": [
+  "rouge",
+  "orange",
+  "jaune",
+  "vert clair",
+  "vert",
+  "turquoise",
+  "bleu clair",
+  "bleu",
+  "violet",
+  "lilas",
+  "rose",
+  "fuchsia",
+  "pêche",
+  "marron",
+  "gris",
+  "noir",
+  "blanc",
+  "arc-en-ciel"
+ ],
+ "colorBar": "Couleurs",
+ "toolBar": "Façons de colorier",
+ "size": "Taille",
+ "sizes": [
+  "petite",
+  "moyenne",
+  "grande"
+ ],
+ "undo": "Annuler",
+ "redo": "Rétablir",
+ "save": "Garder",
+ "clear": "Recommencer",
+ "clearAsk": "Tu veux une feuille blanche ?",
+ "clearInfo": "Le dessin colorié sera effacé. Tu peux encore le retrouver avec « Annuler » tant que tu restes ici.",
+ "yes": "Oui, effacer",
+ "no": "Non, je le garde",
+ "saveInfo": "Appuie longuement sur le dessin et choisis de l’enregistrer dans tes photos. Sur ordinateur, fais un clic droit.",
+ "download": "Télécharger le dessin",
+ "saveAlt": "Le dessin colorié",
+ "pause": "Mettre l’histoire en pause",
+ "resume": "Continuer l’histoire",
+ "next": "Une autre histoire",
+ "paper": "Feuille à colorier : {name}. Au clavier, déplace-toi avec les flèches et appuie sur Espace pour poser ou lever la couleur.",
+ "music": "Musique",
+ "voice": "Voix de Wolmuti",
+ "sounds": "Sons",
+ "inside": "Rester dans les lignes",
+ "insideInfo": "La couleur reste dans la partie touchée. Désactive pour colorier partout.",
+ "noVoice": "Cet appareil n’a pas de voix française : les histoires se lisent dans la bulle.",
+ "settings": "Réglages",
+ "language": "Langue",
+ "manual": "Manuel",
+ "legal": "Licence et nouveautés",
+ "bug": "Assistance",
+ "man": [
+  [
+   "Choisir",
+   "Touche un thème, puis un dessin. Les dessins commencés restent comme tu les as laissés."
+  ],
+  [
+   "Colorier",
+   "Choisis une couleur et une façon de colorier, puis glisse le doigt sur la feuille. Le pot de peinture remplit une partie d’un seul geste."
+  ],
+  [
+   "Dans les lignes",
+   "La couleur reste dans la partie touchée. Cela se désactive dans les Réglages."
+  ],
+  [
+   "Les histoires",
+   "Wolmuti raconte pendant que l’on colorie. Tu peux l’arrêter ou demander une autre histoire."
+  ],
+  [
+   "Clavier",
+   "Quand la feuille est choisie, les flèches déplacent la couleur et Espace la pose ou la lève. Ctrl+Z annule."
+  ],
+  [
+   "Les dessins",
+   "Ils s’enregistrent tout seuls sur cet appareil et n’en sortent pas. Pour en garder un dans tes photos, utilise « Garder »."
+  ]
+ ],
+ "newsTitle": "Nouveautés de la version 0.1.0-beta.1",
+ "news": "Première version d’essai : 89 dessins dans 11 thèmes, une feuille libre, 8 façons de colorier, une histoire pour chaque dessin, une musique originale et cinq langues.",
+ "info": "Âge conseillé : dès 3 ans, avec un adulte à côté. Aucune publicité, aucun achat, aucune donnée collectée. Imaginé par nous, réalisé avec l’IA : code, dessins, histoires et musique.",
+ "parts": "Composants",
+ "partsInfo": "Polices Montserrat et Inter, sous licence SIL Open Font License 1.1. Tout le reste est original.",
+ "licence": "Licence d’utilisation",
+ "ofl": "Texte de la licence des polices",
+ "bugInfo": "Écris à support@wolmuti.com et ajoute ces lignes. Rien ne part tout seul : c’est toi qui lis et qui envoies.",
+ "copy": "Copier les lignes",
+ "copied": "Copié.",
+ "mail": "Écrire un e-mail",
+ "site": "Aller sur le site",
+ "stories": {
+  "cat": [
+   "Miette et la lune",
+   "Il était une fois Miette, un chat qui voulait attraper la lune.",
+   "Un soir, il vit une pelote de laine toute ronde. La voilà, dit-il, elle est tombée !",
+   "Il la poursuivit sous le lit, sur le canapé et derrière la porte.",
+   "Le fil tournait, tournait, et Miette se retrouva emballé comme un cadeau.",
+   "Alors il se mit à rire, et à la fenêtre la lune rit aussi.",
+   "Tu le savais ? Les chats dorment plus de douze heures par jour."
+  ],
+  "elephant": [
+   "L’éternuement de Nina",
+   "Nina la petite éléphante avait un rhume aussi gros qu’elle.",
+   "Atchoum ! Le chapeau de la girafe s’envola.",
+   "Atchoum ! Celui du singe s’envola aussi.",
+   "Ses amis lui offrirent une très, très longue écharpe, rien que pour sa trompe.",
+   "Nina guérit, et maintenant sa trompe ne souffle que des bulles de savon.",
+   "Tu le savais ? L’éléphant aspire l’eau avec sa trompe, puis l’envoie dans sa bouche."
+  ],
+  "butterfly": [
+   "Le papillon blanc",
+   "Un matin, Lilla le papillon se réveilla tout blanc.",
+   "Il demanda un peu de rouge au coquelicot, et le coquelicot dit oui.",
+   "Il demanda un peu de bleu au ciel et un peu de jaune au soleil.",
+   "Ses ailes devinrent un arc-en-ciel.",
+   "Depuis, quand il vole, il chatouille les fleurs pour dire merci.",
+   "Tu le savais ? Les papillons sentent les goûts avec leurs pattes."
+  ],
+  "whale": [
+   "La baleine qui chante",
+   "Onde la baleine chantait si bien que les bateaux dansaient.",
+   "Un jour, elle perdit sa voix. La mer devint toute silencieuse.",
+   "Un petit poisson lui apporta une tisane d’algues, avec beaucoup de miel.",
+   "Onde fit un énorme gargarisme, et il plut sur toute la plage.",
+   "Puis elle chanta la plus longue berceuse du monde.",
+   "Tu le savais ? La baleine bleue est le plus grand animal qui existe."
+  ],
+  "octopus": [
+   "Les gants d’Otto",
+   "Otto le poulpe avait huit bras et pas un seul gant.",
+   "Mamie Étoile de mer lui en fit un rouge, un bleu, un jaune…",
+   "Mais au huitième, le premier était déjà perdu !",
+   "Otto le chercha partout. Un crabe le portait comme chapeau.",
+   "Il lui allait si bien qu’Otto le lui offrit.",
+   "Tu le savais ? Le poulpe a trois cœurs."
+  ],
+  "turtle": [
+   "La fête au fond de la mer",
+   "Lina la tortue partit pour la fête, tout, tout doucement.",
+   "En route, elle salua chaque poisson, chaque coquillage et chaque bulle.",
+   "Quand elle arriva, la fête était finie. Oh, quel dommage !",
+   "Mais tous ceux qu’elle avait salués l’avaient suivie.",
+   "Alors la fête recommença, encore plus belle.",
+   "Tu le savais ? Les tortues de mer naissent sur la plage, dans un œuf."
+  ],
+  "rocket": [
+   "La fusée et le noir",
+   "Pim était une petite fusée qui avait un peu peur du noir.",
+   "Elle monta, monta, au-dessus des nuages, les yeux fermés.",
+   "Puis elle en ouvrit un, et vit une petite étoile qui lui faisait coucou.",
+   "Elle ouvrit l’autre, et vit mille étoiles allumées rien que pour elle.",
+   "Le noir, pensa Pim, sert à faire briller les étoiles.",
+   "Tu le savais ? Dans l’espace, les astronautes dorment attachés pour ne pas s’envoler."
+  ],
+  "alien": [
+   "Zizi cherche un bonjour",
+   "Zizi avait trois yeux, deux antennes et aucun mot.",
+   "Zizi vint sur la Terre en chercher un beau à rapporter à la maison.",
+   "Zizi essaya ouaf, et un chien répondit. Zizi essaya miaou, et un chat arriva.",
+   "Puis Zizi rencontra un enfant, qui leva la main et dit : bonjour !",
+   "Zizi le mit dans sa poche, et maintenant, sur sa planète, tout le monde se dit bonjour.",
+   "Tu le savais ? Personne n’a encore rencontré d’extraterrestre, mais les scientifiques en cherchent."
+  ],
+  "planets": [
+   "La ronde des planètes",
+   "Autrefois, les planètes ne bougeaient pas, et elles s’ennuyaient beaucoup.",
+   "Faisons une ronde ! dit le Soleil. Moi, je me mets au milieu.",
+   "Saturne apporta son anneau, et la Terre prit la Lune par la main.",
+   "Elles tournèrent si bien qu’elles ne se sont plus jamais arrêtées.",
+   "Et moi, Wolmuti, parfois je tourne avec elles.",
+   "Tu le savais ? Les anneaux de Saturne sont faits de morceaux de glace et de roche."
+  ],
+  "castle": [
+   "Le roi sans clé",
+   "Le roi Pancrace avait perdu la clé de son château.",
+   "Il frappa fort, mais tout le monde dormait, même les armures.",
+   "Il essaya de chanter, et une poule se montra. Il essaya de danser, et une fenêtre rit.",
+   "Puis il essaya de dire : s’il te plaît. Et la porte s’ouvrit toute seule.",
+   "C’était une porte très polie.",
+   "Tu le savais ? Beaucoup de châteaux étaient entourés d’un fossé plein d’eau."
+  ],
+  "dragon": [
+   "Le dragon à bulles",
+   "Fumet était un dragon, mais il ne savait pas cracher du feu.",
+   "Il soufflait très fort, et de sa bouche sortaient des bulles de savon.",
+   "Les autres dragons riaient, jusqu’au jour où il fit très chaud.",
+   "Alors Fumet souffla, et tous prirent un bain de mousse.",
+   "Maintenant, chez les dragons, le samedi est le jour des bulles.",
+   "Tu le savais ? Les dragons vivent dans les contes, mais il existe un grand lézard appelé dragon de Komodo."
+  ],
+  "mushroom": [
+   "La maison de Poivre",
+   "Dans un champignon rouge vivait Poivre, le lutin le plus soigneux du bois.",
+   "Chaque matin, il faisait briller les pois de son toit, un par un.",
+   "Une nuit, le vent en emporta un, et une luciole entra par le trou.",
+   "Reste donc, dit Poivre, comme ça je n’ai plus besoin de lampe.",
+   "Depuis, le pois qui manque est la plus jolie fenêtre du bois.",
+   "Tu le savais ? Les champignons des bois se regardent et ne se mangent pas, sauf si un expert les a vérifiés."
+  ],
+  "train": [
+   "Le petit train curieux",
+   "Touffe était un petit train qui voulait voir ce qu’il y a après le virage.",
+   "Après le premier virage, il y avait un pré, avec trois vaches à la fenêtre.",
+   "Après le deuxième, il y avait un pont, et sous le pont un canard qui sifflait.",
+   "Après le troisième, il y avait sa maison, avec la lumière allumée.",
+   "Quel beau tour ! dit Touffe. Demain, je le refais à l’envers.",
+   "Tu le savais ? Les premiers trains avançaient grâce à la vapeur de l’eau bouillante."
+  ],
+  "tractor": [
+   "Le tracteur et la graine",
+   "Broum le tracteur trouva une toute petite graine.",
+   "Que deviendras-tu ? lui demanda-t-il. Mais la graine dormait.",
+   "Broum lui fit un lit de terre et lui chanta : broum, broum, broum.",
+   "La pluie passa, le soleil aussi, et une feuille pointa son nez.",
+   "Puis un tournesol haut comme une maison, qui chaque matin salue Broum.",
+   "Tu le savais ? Les grandes roues aident le tracteur à ne pas s’enfoncer dans la boue."
+  ],
+  "balloon": [
+   "La montgolfière gourmande",
+   "Nuage était une montgolfière qui voulait goûter le ciel.",
+   "Elle goûta un nuage blanc : il avait un goût de crème.",
+   "Elle goûta un nuage rose : il avait un goût de fraise.",
+   "Puis elle en goûta un gris, et elle eut le hoquet. Hic, hic, il plut !",
+   "En bas, les fleurs ouvrirent la bouche et burent, toutes contentes.",
+   "Tu le savais ? Les premiers passagers d’une montgolfière furent un mouton, un canard et un coq."
+  ],
+  "blank": [
+   "La feuille blanche",
+   "Bonjour, je suis Wolmuti ! Cette feuille est toute à toi.",
+   "Un jour, une feuille blanche croyait n’avoir rien à dire.",
+   "Puis un enfant y fit un petit point, et le point devint un soleil.",
+   "Sous le soleil poussa une maison, et dans la maison une fête.",
+   "La feuille blanche n’était pas vide : elle t’attendait.",
+   "Tu le savais ? Le jaune et le bleu ensemble font du vert. Essaie avec le pinceau !"
+  ],
+  "dog": [
+   "Le chien et son os",
+   "Biscuit a enterré son os, puis il a oublié où. Il a creusé tout le jardin et il a trouvé trois de mes chaussettes !",
+   "Tu le sais ? Un chien reconnaît ses amis à leur odeur."
+  ],
+  "lion": [
+   "Le lion décoiffé",
+   "Le roi Lion a perdu son peigne et sa crinière est devenue un buisson. Un petit oiseau y a fait son nid, et il en était ravi.",
+   "Tu le sais ? Le rugissement du lion s’entend de très loin."
+  ],
+  "rabbit": [
+   "Le lapin et la carotte",
+   "Sautille a planté une carotte et lui a chanté une chanson chaque soir. Elle est devenue si grande que tout le monde en a mangé.",
+   "Tu le sais ? Un lapin content fait de grands bonds en l’air."
+  ],
+  "owl": [
+   "Le hibou bien réveillé",
+   "Le hibou ne dort jamais la nuit. Un jour je lui ai demandé pourquoi, et il a dit : il faut bien compter les étoiles !",
+   "Tu le sais ? Le hibou tourne la tête presque tout en arrière."
+  ],
+  "bear": [
+   "L’ours et le miel",
+   "L’ours Bruno voulait une cuillère de miel. Les abeilles ont dit : apporte d’abord une fleur ! Il en a apporté cent.",
+   "Tu le sais ? L’hiver, l’ours dort pendant des semaines."
+  ],
+  "frog": [
+   "La grenouille chanteuse",
+   "Gina la grenouille chantait coâ coâ sous la lune. Toute la mare tapait des mains, même les poissons, qui n’en ont pas !",
+   "Tu le sais ? Bébé, la grenouille est un têtard avec une queue."
+  ],
+  "giraffe": [
+   "La girafe curieuse",
+   "Lila la girafe regardait toujours au-dessus des nuages. Un jour elle m’a vu passer et m’a fait un bisou sur le nez.",
+   "Tu le sais ? La girafe est l’animal le plus grand en hauteur."
+  ],
+  "penguin": [
+   "Le manchot à l’écharpe",
+   "Pino le manchot avait froid au cou. Mamie lui a tricoté une écharpe si longue que tous ses amis y tenaient.",
+   "Tu le sais ? Le manchot ne vole pas, mais il nage très bien."
+  ],
+  "fish": [
+   "Le poisson à rayures",
+   "Un petit poisson voulait de nouvelles rayures chaque jour. La mer lui a dit : les tiennes sont déjà très belles. Il a fait une bulle de joie.",
+   "Tu le sais ? Les poissons dorment les yeux ouverts."
+  ],
+  "crab": [
+   "Le crabe danseur",
+   "Pince le crabe ne savait danser que sur le côté. Il a inventé la danse de côté, et toute la plage la danse.",
+   "Tu le sais ? Beaucoup de crabes marchent de côté."
+  ],
+  "jellyfish": [
+   "La méduse parapluie",
+   "Quand il pleut sur la mer, les petits poissons s’abritent sous Ombrelle la méduse. Elle rit, car ils sont déjà tout mouillés !",
+   "Tu le sais ? La méduse n’a pas d’os."
+  ],
+  "starfish": [
+   "L’étoile de mer",
+   "Une étoile du ciel et une étoile de mer se saluent chaque nuit. L’une brille en haut, l’autre fait coucou avec cinq bras.",
+   "Tu le sais ? Si elle perd un bras, l’étoile de mer peut le faire repousser."
+  ],
+  "submarine": [
+   "Le sous-marin citron",
+   "Je suis descendu au fond de la mer en sous-marin. Une pieuvre a frappé à la vitre : tu as des biscuits ?",
+   "Tu le sais ? Le sous-marin regarde hors de l’eau avec un périscope."
+  ],
+  "astronaut": [
+   "L’astronaute",
+   "Une astronaute est venue me voir avec un cadeau : un petit caillou de Lune. Je lui ai offert un grand rire.",
+   "Tu le sais ? Dans l’espace, les astronautes flottent comme des ballons."
+  ],
+  "ufo": [
+   "La soucoupe volante",
+   "Zip volait dans sa soucoupe à pois lumineux. Il s’est arrêté sur un pré pour demander : où sont les glaces, s’il vous plaît ?",
+   "Puis il a fait un clin d’œil et il a filé, vite comme une idée."
+  ],
+  "robot": [
+   "Le gentil robot",
+   "Bip le robot savait compter jusqu’à un million, mais pas faire de câlins. Une petite fille le lui a appris en une seconde.",
+   "Maintenant Bip a une lumière en forme de cœur."
+  ],
+  "moon": [
+   "La Lune endormie",
+   "La Lune bâillait et ne trouvait pas le sommeil. Les étoiles lui ont chanté une berceuse, et elle est devenue toute fine.",
+   "Tu le sais ? La Lune tourne autour de la Terre."
+  ],
+  "unicorn": [
+   "La licorne et l’arc-en-ciel",
+   "Une licorne a trouvé un arc-en-ciel sans couleurs. Elle l’a touché avec sa corne et a dit : à toi de choisir !",
+   "Et il est devenu le plus beau de tous."
+  ],
+  "princess": [
+   "La princesse exploratrice",
+   "La princesse Violette avait une couronne et aussi des bottes. Chaque matin elle découvrait un nouveau chemin.",
+   "Et elle rentrait toujours à l’heure du goûter."
+  ],
+  "ship": [
+   "Le voilier",
+   "Le capitaine cherchait une île, mais sa carte était à l’envers. Il est arrivé chez ses amis, et c’était le bon endroit.",
+   "Tu le sais ? Le voilier avance poussé par le vent."
+  ],
+  "chest": [
+   "Le coffre au trésor",
+   "J’ai trouvé un coffre au bout de la plage. Dedans, des pièces, une perle et un mot : partage avec tes amis !",
+   "Et c’est ce que j’ai fait."
+  ],
+  "wizard": [
+   "Le magicien distrait",
+   "Le magicien Barbichette voulait faire apparaître un lapin. Un gâteau est apparu ! Il l’a mangé avec le lapin, arrivé plus tard.",
+   "Abracadabra, et bon appétit."
+  ],
+  "gnomehouse": [
+   "La maison des lutins",
+   "Dans cette maison vivent sept lutins, avec une seule paire de pantoufles. Ils la portent chacun son jour.",
+   "La nuit, par la fenêtre, on entend de tout petits ronflements."
+  ],
+  "fairy": [
+   "La fée des rêves",
+   "Une fée versait de la poussière d’étoiles sur les oreillers. À ceux qui dormaient, elle offrait un rêve avec des ailes.",
+   "Ce soir, elle passera peut-être chez toi."
+  ],
+  "car": [
+   "La voiture rouge",
+   "Pépé conduisait tout doucement pour saluer tout le monde. Bonjour chat ! Bonjour arbre ! Bonjour nuage !",
+   "Il est arrivé dernier, mais avec cent nouveaux amis."
+  ],
+  "bus": [
+   "Le bus joyeux",
+   "Dans le bus de Gino, on monte en chantant. D’abord un chien, puis une mamie, puis toute une fanfare !",
+   "Et le bus dansait à chaque virage."
+  ],
+  "firetruck": [
+   "Le camion de pompiers",
+   "Une petite chatte était montée sur le plus grand arbre. Les pompiers sont venus avec l’échelle, et elle est descendue en ronronnant.",
+   "Bravo les pompiers, toujours prêts à aider."
+  ],
+  "plane": [
+   "L’avion dans les nuages",
+   "Un avion a chatouillé un nuage. Le nuage a tant ri qu’il a plu de la limonade.",
+   "Tu le sais ? Les ailes aident l’avion à rester en l’air."
+  ],
+  "sailboat": [
+   "Le petit bateau à voile",
+   "Le petit bateau attendait le vent. Le vent est arrivé en retard, s’est excusé et l’a poussé jusqu’à l’horizon.",
+   "Un poisson orange lui tenait compagnie."
+  ],
+  "helicopter": [
+   "L’hélicoptère",
+   "Flap flap flap ! L’hélicoptère Myrtille peut rester immobile dans le ciel comme une libellule.",
+   "Un jour il s’est arrêté pour laisser passer un papillon."
+  ],
+  "bicycle": [
+   "Le vélo",
+   "J’ai mis une fleur dans le panier de mon nouveau vélo. Elle perdait un pétale à chaque tour, et un pré poussait derrière moi !",
+   "Tu le sais ? Le casque protège la tête."
+  ],
+  "digger": [
+   "La pelleteuse",
+   "Rita la pelleteuse creusait un trou énorme. C’est pour qui ? Elle a répondu : pour planter un arbre immense !",
+   "Maintenant les oiseaux la remercient chaque matin."
+  ],
+  "trex": [
+   "Le tyrannosaure",
+   "Le tyrannosaure avait les bras courts et n’arrivait pas à lacer ses chaussures. Ses amis l’ont aidé, deux nœuds chacun.",
+   "Tu le sais ? Ses dents étaient longues comme des bananes."
+  ],
+  "longneck": [
+   "Le dinosaure au long cou",
+   "Long-Long mangeait les feuilles les plus hautes et racontait à tous le temps qu’il faisait là-haut.",
+   "Tu le sais ? Certains dinosaures étaient longs comme trois bus."
+  ],
+  "stego": [
+   "Le stégosaure",
+   "Stella le stégosaure avait plein de plaques sur le dos. Ses amis y accrochaient des lumières pour la fête.",
+   "Tu le sais ? Le stégosaure ne mangeait que des plantes."
+  ],
+  "triceratops": [
+   "Le tricératops",
+   "Trois cornes, trois chapeaux ! Tito le tricératops en changeait chaque jour pour faire rire les petits.",
+   "Tu le sais ? Son nom veut dire visage à trois cornes."
+  ],
+  "ptero": [
+   "Le reptile volant",
+   "Ptérino volait au-dessus des montagnes et portait le courrier. Une lettre disait seulement : je t’aime.",
+   "Tu le sais ? Les ptérosaures volaient avec des ailes de peau."
+  ],
+  "dinoegg": [
+   "L’œuf de dinosaure",
+   "Crac ! L’œuf s’est ouvert et un museau vert est sorti. Il a dit son premier mot : coucou !",
+   "Tu le sais ? Tous les dinosaures sortaient d’un œuf."
+  ],
+  "volcano": [
+   "Le volcan",
+   "Bruno le volcan avait le hoquet. Hic ! Et un petit nuage sortait. Il a bu toute la mare et c’est passé.",
+   "Tu le sais ? La roche brûlante qui sort du volcan s’appelle la lave."
+  ],
+  "cow": [
+   "La vache à la cloche",
+   "Ding dong ! Marguerite sonnait sa cloche pour réveiller le coq, qui dormait encore ce matin-là.",
+   "Tu le sais ? La vache passe des heures à mâcher l’herbe."
+  ],
+  "pig": [
+   "Le petit cochon dans la boue",
+   "Rosette a pris un bain de boue. Puis un bain d’eau. Puis encore un bain de boue !",
+   "Tu le sais ? La boue garde le cochon au frais."
+  ],
+  "chick": [
+   "Le poussin",
+   "Piou était si jaune qu’un tournesol lui a dit : bonjour, cousin ! Depuis, ils prennent le soleil ensemble.",
+   "Tu le sais ? Le poussin casse sa coquille avec son bec."
+  ],
+  "sheep": [
+   "Le mouton tout doux",
+   "Nuage le mouton s’est endormi dans le pré. Le vent l’a pris pour un vrai nuage et a soufflé sur son nez. Atchoum !",
+   "Tu le sais ? Avec la laine, on fait des pulls."
+  ],
+  "duck": [
+   "Le canard",
+   "Coin-Coin le canard a appris à nager à un bateau en papier. Ils ont tourné en rond jusqu’au soir.",
+   "Tu le sais ? Les plumes du canard restent sèches."
+  ],
+  "horse": [
+   "Le cheval",
+   "Vent le cheval courait si vite que son ombre a demandé une pause. Ils ont mangé une pomme ensemble.",
+   "Tu le sais ? Le cheval peut dormir debout."
+  ],
+  "barn": [
+   "La ferme",
+   "Le soir, à la ferme rouge, tout le monde se dit bonne nuit. Meuh ! Bêê ! Groin ! Et puis, silence.",
+   "Seul le hibou reste éveillé pour monter la garde."
+  ],
+  "icecream": [
+   "La glace",
+   "Une glace avait peur du soleil. Un enfant lui a dit : n’aie pas peur, je te mange avant ! C’était la fin la plus douce du monde.",
+   "Et toi, quel est ton parfum préféré ?"
+  ],
+  "cake": [
+   "Le gâteau d’anniversaire",
+   "Aujourd’hui, c’est l’anniversaire d’une fourmi. Trois bougies, mille invités et une part grande comme une miette.",
+   "Souffle fort et fais un vœu !"
+  ],
+  "cupcake": [
+   "Le petit gâteau",
+   "Le pâtissier a posé la cerise et le petit gâteau a souri. Plus personne ne voulait le manger !",
+   "Alors il en a fait un autre, pour le goûter."
+  ],
+  "pizza": [
+   "La pizza",
+   "Une part de pizza rêvait d’être un cerf-volant. Elle avait déjà la bonne forme, il lui manquait juste un fil.",
+   "Un fil de fromage, bien sûr !"
+  ],
+  "apple": [
+   "La pomme et la chenille",
+   "Une chenille a demandé à la pomme : je peux habiter ici ? Oui, a dit la pomme, mais essuie tes chaussures.",
+   "Elle en avait tellement à essuyer !"
+  ],
+  "fruit": [
+   "La coupe de fruits",
+   "Dans la coupe, la banane servait de toboggan. Les raisins descendaient en riant, un par un.",
+   "Tu le sais ? Chaque fruit a ses couleurs."
+  ],
+  "watermelon": [
+   "La pastèque",
+   "La pastèque riait toujours et montrait ses pépins. Un enfant les a plantés, et l’été suivant tout le jardin riait.",
+   "Tu le sais ? La pastèque est presque toute faite d’eau."
+  ],
+  "sunflower": [
+   "Le tournesol",
+   "Le tournesol suivait le soleil toute la journée. Un soir il s’est retourné et a vu la lune. Oh, toi aussi tu es belle !",
+   "Tu le sais ? Il y a plein de graines dans son cœur."
+  ],
+  "bigtree": [
+   "Le grand arbre",
+   "Un vieil arbre racontait des histoires aux oiseaux. Quand il était fatigué, il laissait tomber une pomme : fin du chapitre.",
+   "Tu le sais ? Un arbre peut vivre des centaines d’années."
+  ],
+  "ladybug": [
+   "La coccinelle",
+   "La coccinelle comptait ses points : un, deux, trois… Elle se trompait toujours, parce que ça chatouille.",
+   "Tu le sais ? La coccinelle sait aussi voler."
+  ],
+  "snail": [
+   "L’escargot",
+   "Lento l’escargot est parti à la fête le lundi. Il est arrivé le dimanche, et c’était juste le bon jour.",
+   "Tu le sais ? L’escargot porte toujours sa maison."
+  ],
+  "bee": [
+   "L’abeille",
+   "Bzz ! Zoé l’abeille allait de fleur en fleur et disait merci à chacune. Voilà pourquoi son miel était le meilleur.",
+   "Tu le sais ? Les abeilles aident les fleurs à faire des fruits."
+  ],
+  "cactus": [
+   "Le cactus",
+   "Le cactus voulait un câlin, mais il piquait. Un ami lui a mis un pull tout doux, et ils se sont serrés toute la journée.",
+   "Tu le sais ? Le cactus garde l’eau à l’intérieur."
+  ],
+  "birdhouse": [
+   "Le nichoir",
+   "Un oiseau bleu a trouvé une maison à la porte ronde. Sur la sonnette il a écrit : sifflez, s’il vous plaît.",
+   "Depuis, chaque visite est une chanson."
+  ],
+  "gift": [
+   "Le cadeau",
+   "Un paquet mystérieux faisait tic tic. Une horloge ? Un grillon ? Non, un câlin très pressé de sortir !",
+   "Et toi, tu y mettrais quoi ?"
+  ],
+  "balloons": [
+   "Les ballons",
+   "Trois ballons voulaient voir le monde. Le ruban les tenait bien et disait : ensemble, on vole mieux !",
+   "Et ils ont salué tout le monde de là-haut."
+  ],
+  "clown": [
+   "Le clown",
+   "Pastille a perdu son nez rouge. Il l’a cherché partout. Il était sur un petit chien, qui riait !",
+   "Ainsi, le cirque a eu deux clowns."
+  ],
+  "easteregg": [
+   "L’œuf de Pâques",
+   "Un œuf blanc voulait s’habiller pour la fête. Il a mis des rayures, des pois et des zigzags, tous ensemble.",
+   "Dans l’herbe on l’a trouvé tout de suite : c’était le plus joyeux."
+  ],
+  "pumpkin": [
+   "La citrouille souriante",
+   "Une citrouille voulait faire peur, mais elle éclatait toujours de rire. Bouh ! Ha ha ha !",
+   "Elle est devenue la lanterne la plus gentille du village."
+  ],
+  "snowman": [
+   "Le bonhomme de neige",
+   "Flocon avait une carotte comme nez. Un lapin la regardait toujours. On en a apporté une autre, et ils sont devenus amis.",
+   "Tu le sais ? Les flocons de neige ont six pointes."
+  ],
+  "xmastree": [
+   "Le sapin de Noël",
+   "Le petit sapin pensait que personne ne le voyait. Puis les lumières se sont allumées, et même les étoiles sont venues regarder.",
+   "Quelle boule vas-tu colorier en premier ?"
+  ],
+  "teddy": [
+   "L’ours en peluche",
+   "Doudou garde tes rêves. Si un mauvais rêve arrive, il le chatouille et le rêve se sauve.",
+   "Bonne nuit, petit ours."
+  ],
+  "puppet": [
+   "La poupée",
+   "Lina la poupée a invité tous les jouets à goûter. Le robot a apporté des boulons, elle des biscuits.",
+   "Devine ce qui a disparu en premier !"
+  ],
+  "ball": [
+   "Le ballon",
+   "Le ballon a rebondi si haut qu’il est arrivé chez moi dans l’espace. Je l’ai renvoyé avec une boucle de vent.",
+   "S’il tombe près de toi, c’est mon bonjour !"
+  ],
+  "kite": [
+   "Le cerf-volant",
+   "Le cerf-volant faisait des galipettes dans le ciel. Un moineau a demandé : tu m’apprends ? Et ils en ont fait à deux.",
+   "Tu le sais ? Le cerf-volant a besoin du vent."
+  ],
+  "drum": [
+   "Le tambour",
+   "Boum boum boum ! Le tambour voulait réveiller le soleil. Il est arrivé en dansant, et ce jour-là a duré un peu plus.",
+   "Tape des mains avec moi : un, deux, trois !"
+  ],
+  "guitar": [
+   "La guitare",
+   "Une guitare ne chantait que des chansons joyeuses. Un soir elle a essayé une berceuse, et elle s’est endormie aussi.",
+   "Tu le sais ? Les cordes vibrent et font la musique."
+  ],
+  "blocks": [
+   "Les cubes",
+   "Avec six cubes j’ai construit un château. Il est tombé, alors j’ai fait un train. Il est tombé, alors un dragon !",
+   "Avec les cubes, on ne se trompe jamais."
+  ]
+ }
+}

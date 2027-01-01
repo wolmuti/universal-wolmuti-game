@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Wolmuti gioca con i colori</title>
+<meta name="claude:search" content="Libro da colorare per bambini dai 3 anni con Wolmuti, il pianetino azzurro con la bocca a forma di W. Si sceglie un tema e un disegno bianco, si colora con matite, pastelli, pennarelli, pennello, brillantini, timbri e secchiello, mentre Wolmuti racconta fiabe e curiosità con una musichetta originale. In cinque lingue.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Disegni bianchi da colorare e storie raccontate da Wolmuti, dai 3 anni.">
+<meta name="theme-color" content="#5bb8ff">
+<style>/*CSS*/</style>
+</head>
+<body>
+<main id="home">
+  <div id="sky" aria-hidden="true"></div>
+  <header><span class="games"><img src="/*LOGO*/" alt="" width="26" height="26">Wolmuti Games</span><span class="beta">BETA</span></header>
+  <section class="hero">
+    <h1 id="h1"></h1>
+    <div class="sheet" aria-hidden="true"><div class="half a"></div><div class="half b"></div></div>
+    <canvas id="wHome" role="img" aria-label="Wolmuti"></canvas>
+  </section>
+  <section class="go">
+    <p data-t="lead"></p>
+    <button id="bPlay" class="main" data-t="play"></button>
+    <div class="row"><span class="age" data-t="age"></span><button class="plain bGrown" data-t="grown"></button></div>
+  </section>
+</main>
+
+<main id="pick" hidden>
+  <header><button class="ic" id="bHome" data-l="home"><svg viewBox="0 0 24 24"><path d="M4 11.500 12 4l8 7.500M6.500 10v9.500h11V10"/></svg></button><h2 data-t="choose"></h2></header>
+  <nav id="themes"></nav>
+  <div id="cards"></div>
+</main>
+
+<main id="play" hidden>
+  <div id="top">
+    <button class="ic" id="bBack" data-l="back"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <span class="gap"></span>
+    <button class="ic" id="bUndo" data-l="undo"><svg viewBox="0 0 24 24"><path d="M9 6 4 11l5 5M4 11h10a5 5 0 0 1 0 10h-3"/></svg></button>
+    <button class="ic" id="bRedo" data-l="redo"><svg viewBox="0 0 24 24"><path d="m15 6 5 5-5 5M20 11H10a5 5 0 0 0 0 10h3"/></svg></button>
+    <button class="ic" id="bClear" data-l="clear"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></button>
+    <button class="ic" id="bSave" data-l="save"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg></button>
+    <button class="ic bGrown" data-l="grown"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div id="desk"><div id="paper" tabindex="0" role="application"><canvas id="cPaint" width="1000" height="1000"></canvas><canvas id="cLive" width="1000" height="1000"></canvas><canvas id="cLine"></canvas><i id="pen" hidden></i></div></div>
+  <div id="tale">
+    <canvas id="wPlay" role="img" aria-label="Wolmuti"></canvas>
+    <div id="bubble"><strong id="taleName"></strong><p id="taleText" aria-live="polite"></p></div>
+    <div id="taleBtns"><button class="ic" id="bTale"><svg viewBox="0 0 24 24"><path id="icPause" d="M8 5v14M16 5v14"/><path id="icGo" d="M8 5l11 7-11 7z"/></svg></button><button class="ic" id="bNext" data-l="next"><svg viewBox="0 0 24 24"><path d="M5 5l9 7-9 7zM18 5v14"/></svg></button></div>
+  </div>
+  <div id="colors" role="radiogroup"></div>
+  <div id="extra"><div id="sizes" role="radiogroup"></div><div id="stamps" role="radiogroup"></div></div>
+  <div id="tools" role="radiogroup"></div>
+</main>
+
+<dialog id="dMenu"><div class="bar"><h2 data-t="grown"></h2><button class="ic" data-x data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <details open><summary data-t="settings"></summary><div id="sets"></div><p id="noVoice" class="warn" data-t="noVoice" hidden></p>
+    <label class="lang"><span data-t="language"></span><select id="lang"></select></label></details>
+  <details><summary data-t="manual"></summary><div id="man"></div></details>
+  <details><summary data-t="legal"></summary><h3 data-t="newsTitle"></h3><p data-t="news"></p><p data-t="info"></p><h3 data-t="parts"></h3><p data-t="partsInfo"></p>
+    <details><summary data-t="ofl"></summary><pre id="ofl" lang="en"></pre></details><details><summary data-t="licence"></summary><pre id="lic"></pre></details></details>
+  <details><summary data-t="bug"></summary><p data-t="bugInfo"></p><pre id="bugData"></pre><div class="row"><button class="plain" id="bCopy" data-t="copy"></button><a class="plain" id="aMail" data-t="mail"></a></div><p id="msg" role="status"></p></details>
+  <p class="foot"><a id="aSite" href="https://wolmuti.com/it/giochi/" target="_blank" rel="noopener" data-t="site"></a><span>© 2027 Fly System di Toto Alex – wolmuti · support@wolmuti.com</span><span id="ver"></span></p>
+</dialog>
+<dialog id="dSave"><div class="bar"><h2 data-t="save"></h2><button class="ic" data-x data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><img id="shot" alt=""><p data-t="saveInfo"></p><a class="main" id="aDown" data-t="download" hidden></a></dialog>
+<dialog id="dClear"><h2 data-t="clearAsk"></h2><p data-t="clearInfo"></p><div class="row"><button class="plain" id="bNo" data-t="no" autofocus></button><button class="danger" id="bYes" data-t="yes"></button></div></dialog>
+<script>
+/*DATA*/
+/*ART*/
+/*GAME*/
+</script>
+</body>
+</html>
