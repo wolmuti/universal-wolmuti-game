@@ -1,5 +1,5 @@
 // Doppio tocco in ogni schermata: lo schermo non deve ingrandirsi e ogni elemento deve avere touch-action che lo impedisce.
-const {chromium,devices}=require('playwright');
+const {chromium,devices}=require('/opt/node-tools/node_modules/playwright');
 (async()=>{const b=await chromium.launch();let bad=0;for(const d of ['iPhone 13','Pixel 7']){const c=await b.newContext({...devices[d],locale:'it-IT'}),p=await c.newPage(),s=await c.newCDPSession(p);await p.goto('file://'+(process.argv[2]||__dirname+'/out/index.html'));
 const tap=async(x,y)=>{for(let i=0;i<2;i++){await s.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});await s.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await p.waitForTimeout(60);}await p.waitForTimeout(350);};
 const check=async(n,pts)=>{for(const q of pts)await tap(...q);const r=await p.evaluate(()=>({z:visualViewport.scale,t:[...document.querySelectorAll('*')].filter(e=>!['manipulation','pinch-zoom','none'].includes(getComputedStyle(e).touchAction)).length,demo:/\bdemo\b/i.test(document.body.innerText),games:document.body.innerText.includes('Wolmuti Games')}));if(r.z!==1||r.t||r.demo)bad++;console.log(d,n,JSON.stringify(r));};

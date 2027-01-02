@@ -93,7 +93,7 @@
  "sounds": "Sonidos",
  "inside": "Quedarse dentro de las líneas",
  "insideInfo": "El color no sale de la parte tocada. Apágalo para colorear por todas partes.",
- "noVoice": "Este dispositivo no tiene una voz española: los cuentos se leen en el bocadillo.",
+ "noVoice": "La voz no se ha cargado: los cuentos se leen en el bocadillo.",
  "settings": "Ajustes",
  "language": "Idioma",
  "manual": "Manual",
@@ -125,11 +125,11 @@
    "Se guardan solos en este dispositivo y no salen de aquí. Para tener uno en las fotos usa «Guardar»."
   ]
  ],
- "newsTitle": "Novedades de la versión 0.1.0-beta.1",
- "news": "Primera versión de prueba: 89 dibujos en 11 temas, hoja libre, 8 formas de colorear, un cuento para cada dibujo, música original y cinco idiomas.",
- "info": "Edad recomendada: a partir de 3 años, con un adulto cerca. Sin publicidad, sin compras, sin recogida de datos. Imaginado por nosotros, realizado con IA: código, dibujos, cuentos y música.",
+ "newsTitle": "Novedades de la versión 0.1.3",
+ "news": "Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.",
+ "info": "Edad recomendada: a partir de 3 años, con un adulto cerca. Sin publicidad, sin compras, sin recogida de datos. Imaginado por nosotros, realizado con IA: código, dibujos, cuentos, voz y música.",
  "parts": "Componentes",
- "partsInfo": "Tipos de letra Montserrat e Inter, con licencia SIL Open Font License 1.1. El resto es original.",
+ "partsInfo": "Tipos de letra Montserrat e Inter, con licencia SIL Open Font License 1.1. Voz italiana: «Luna» de ElevenLabs. Voz en los demás idiomas: Supertonic 3 de Supertone Inc. (modelo con licencia OpenRAIL-M). Las voces están creadas con IA, no leídas por una persona. El resto es original.",
  "licence": "Licencia de uso",
  "ofl": "Texto de la licencia de los tipos de letra",
  "bugInfo": "Escribe a support@wolmuti.com y añade estas líneas. Nada se envía solo: tú lo lees y tú lo envías.",
@@ -385,7 +385,7 @@
   "chest": [
    "El cofre del tesoro",
    "Encontré un cofre al final de la playa. Dentro había monedas, una perla y una nota: ¡comparte con tus amigos!",
-   "Y eso hice."
+   "¡Y eso es lo que hice!"
   ],
   "wizard": [
    "El mago despistado",
@@ -652,5 +652,9 @@
    "Con seis cubos hice un castillo. Se cayó, y entonces hice un tren. Se cayó, ¡y entonces un dragón!",
    "Con los cubos nunca te equivocas."
   ]
- }
+ },
+ "appSave": "Guardar en las fotos",
+ "appInfo": "El dibujo se guarda en las fotos de este dispositivo. Si el teléfono pregunta dónde, elige una carpeta.",
+ "appSaved": "Hecho: el dibujo está guardado.",
+ "appFail": "No he podido guardarlo. El dibujo sigue aquí: inténtalo otra vez."
 }

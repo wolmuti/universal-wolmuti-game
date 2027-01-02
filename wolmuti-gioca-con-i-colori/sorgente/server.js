@@ -1,0 +1,3 @@
+// Il gioco legge le voci con fetch: serve un piccolo server locale invece di file://
+const http=require('http'),fs=require('fs'),path=require('path');
+module.exports=(dir,senzaVoci)=>new Promise(ok=>{const s=http.createServer((q,r)=>{const u=new URL(q.url,'http://x').pathname,f=path.join(dir,path.normalize(u==='/'?'/index.html':u));if((senzaVoci&&u.startsWith('/voci'))||!f.startsWith(dir)||!fs.existsSync(f)){r.writeHead(404);return r.end();}r.writeHead(200,{'Content-Type':f.endsWith('.mp3')?'audio/mpeg':'text/html'});fs.createReadStream(f).pipe(r);});s.listen(0,'127.0.0.1',()=>ok({url:`http://127.0.0.1:${s.address().port}/`,close:()=>s.close()}));});
