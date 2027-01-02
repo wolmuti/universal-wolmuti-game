@@ -1,7 +1,7 @@
 """Crea il plugin WordPress del gioco, con la stessa struttura di quello di Wolmuti Attack (passare la cartella del plugin di riferimento)."""
 import json,pathlib,re,shutil,sys,zipfile,hashlib
 from PIL import Image
-D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V='0.1.3';P='0.1.4';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
+D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V='0.1.3';P='0.1.5';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
 shutil.rmtree(D/'plugin',ignore_errors=True);(O/'schermate').mkdir(parents=True);(O/'licenza').mkdir()
 T=json.loads((RIF/'testi.json').read_text());G={l:json.loads((D/f'src/lang/{l}.json').read_text()) for l in T}
 X={
@@ -94,6 +94,8 @@ p=p.replace('WOLMUTI_ATK','WOLMUTI_COL').replace('wolmuti_atk','wolmuti_col').re
 p,quanti=re.subn(r' <span class="wd-beta"[^>]*>BETA</span>','',p) # niente scritta BETA nei giochi (Alex, 2027-01-02)
 assert quanti==1 and 'BETA' not in p
 p=p.replace('* Version: '+V,'* Version: '+P,1);assert 'attack' not in p.lower() and p.count('* Version: '+P)==1
+# il server fa tenere le immagini al browser per 2 giorni: la versione nell'indirizzo fa vedere subito quelle nuove
+for a,n in (("'icona.png', __FILE__ )",1),("'.jpg', __FILE__ )",2),("'.webp', __FILE__ )",1)): assert p.count(a)==n,a;p=p.replace(a,a+f" . '?v={P}'")
 (O/f'{N}.php').write_text(p)
 h=(D/'out/index.html').read_text()
 for s in ('<html lang="it">','<title>Wolmuti gioca con i colori</title>','content="Disegni bianchi da colorare e storie raccontate da Wolmuti, dai 3 anni."','</head>','<meta name="voci" content="voci/">'): assert h.count(s)==1,s
