@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.wolmuti.colori">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+  <queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+  <application android:label="@string/nome" android:icon="@mipmap/icona" android:theme="@style/Gioco" android:allowBackup="false" android:hardwareAccelerated="true" android:usesCleartextTraffic="false" android:appCategory="game" android:enableOnBackInvokedCallback="false">
+    <activity android:name=".Gioco" android:exported="true" android:launchMode="singleTask" android:resizeableActivity="true" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

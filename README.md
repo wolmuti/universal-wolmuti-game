@@ -271,9 +271,10 @@ https://wolmuti.com/it/wolmuti-gioca-con-i-colori/
 
 **Novità 0.1.3**
 
+- Aggiunto: App per Android: funziona senza internet e salva i disegni fra le foto.
 - Aggiunto: Wolmuti ha una voce nuova, più naturale e allegra, in tutte e cinque le lingue.
 
-Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.4/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.4/SHA256SUMS.txt)
 
 ## English: Wolmuti Plays with Colours
 
@@ -283,9 +284,10 @@ https://wolmuti.com/en/wolmuti-plays-with-colours/
 
 **What’s new 0.1.3**
 
+- Added: Android app: it works offline and saves pictures to your photos.
 - Added: Wolmuti has a new voice, more natural and cheerful, in all five languages.
 
-Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.4/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.4/SHA256SUMS.txt)
 
 ## Français: Wolmuti joue avec les couleurs
 
@@ -295,9 +297,10 @@ https://wolmuti.com/fr/wolmuti-joue-avec-les-couleurs/
 
 **Nouveautés 0.1.3**
 
+- Ajouté : Application Android : elle fonctionne sans internet et enregistre les dessins dans les photos.
 - Ajouté: Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.
 
-Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.4/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.4/SHA256SUMS.txt)
 
 ## Português: Wolmuti brinca com as cores
 
@@ -307,9 +310,10 @@ https://wolmuti.com/pt/wolmuti-brinca-com-as-cores/
 
 **Novidades 0.1.3**
 
+- Adicionado: App para Android: funciona sem internet e guarda os desenhos nas fotografias.
 - Adicionado: O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.
 
-Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.4/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.4/SHA256SUMS.txt)
 
 ## Español: Wolmuti juega con los colores
 
@@ -319,9 +323,10 @@ https://wolmuti.com/es/wolmuti-juega-con-los-colores/
 
 **Novedades 0.1.3**
 
+- Añadido: App para Android: funciona sin internet y guarda los dibujos en las fotos.
 - Añadido: Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.
 
-Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.4/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.4/SHA256SUMS.txt)
 
 ---
 

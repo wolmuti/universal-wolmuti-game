@@ -1,0 +1,3 @@
+32520081932c20e38d2b76d14755a1ab4295d1713ce8113366985ca10e848cd1  wolmuti-gioca-con-i-colori-0.1.4-wordpress.zip
+5c0c32e51c016117d71786a2bf01cb131819493ad1f7375764ac3f425cf2efde  wolmuti-gioca-con-i-colori-app-0.1.3-wordpress.zip
+98114b443089527cf4f7ec1df46d25946bde114fa5db14e04e365b1bf1acd78f  wolmuti-gioca-con-i-colori-0.1.3.apk
