@@ -1,5 +1,5 @@
 // ---------- Impostazioni e testi ----------
-const $ = id => document.getElementById(id), VERSION = '0.1.3', N = 1000;
+const $ = id => document.getElementById(id), VERSION = '0.1.6', N = 1000;
 const KEY = 'wolmuti-colori';
 const S = { lang: '', music: true, voice: true, sounds: true, inside: true, color: 0, tool: 'crayon', size: 1, stamp: 'star', theme: 'animals' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { /* senza memoria si gioca lo stesso */ }
@@ -251,13 +251,13 @@ function swap(a, b) { if (!a.length || stroke) return; snap(b); paint.putImageDa
 addEventListener('keydown', e => { if (screen === 'play' && !document.querySelector('dialog[open]') && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); e.shiftKey ? swap(redo, undo) : swap(undo, redo); } });
 
 // ---------- Disegni salvati sul dispositivo ----------
-const mem = {}, urls = {}; let dbp = null, saveT = 0, dirty = false;
+const mem = {}, urls = {}; let dbp = null, saveT = 0, dirty = false, saving = Promise.resolve();
 const db = () => dbp || (dbp = new Promise(ok => { try { const r = indexedDB.open(KEY, 1); r.onupgradeneeded = () => r.result.createObjectStore('fogli'); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); r.onblocked = () => ok(null); setTimeout(() => ok(null), 2500); } catch (e) { ok(null); } }));
 const ask = (mode, f) => db().then(d => d && new Promise(ok => { try { const r = f(d.transaction('fogli', mode).objectStore('fogli')); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); } catch (e) { ok(null); } }));
 async function load(id) { if (id in mem) return mem[id]; const b = await ask('readonly', s => s.get(id)); if (!(id in mem)) mem[id] = b ? new Blob([b], { type: 'image/png' }) : null; return mem[id]; }
 function keep() {
-  clearTimeout(saveT); if (!dirty) return Promise.resolve(); dirty = false; const id = pic, c = mk(N); c.getContext('2d').drawImage($('cPaint'), 0, 0);
-  return new Promise(ok => c.toBlob(async b => { if (b) { mem[id] = b; if (urls[id]) { URL.revokeObjectURL(urls[id]); delete urls[id]; } const a = await b.arrayBuffer(); await ask('readwrite', s => s.put(a, id)); } ok(); }, 'image/png'));
+  clearTimeout(saveT); if (!dirty) return saving; dirty = false; const id = pic, c = mk(N); c.getContext('2d').drawImage($('cPaint'), 0, 0);
+  return saving = new Promise(ok => c.toBlob(async b => { if (b) { mem[id] = b; if (urls[id]) { URL.revokeObjectURL(urls[id]); delete urls[id]; } const a = await b.arrayBuffer(); await ask('readwrite', s => s.put(a, id)); } ok(); }, 'image/png'));
 }
 const saveSoon = () => { dirty = true; clearTimeout(saveT); saveT = setTimeout(keep, 700); };
 addEventListener('pagehide', keep); document.addEventListener('visibilitychange', () => { if (document.hidden) { keep(); hush(); if (AC) AC.suspend().catch(() => {}); } else { if (AC) AC.resume().catch(() => {}); if (screen === 'play' && tale.on) say(); } });
@@ -319,13 +319,18 @@ function texts() {
   $('h1').innerHTML = `<b>${esc(L.h1[0])}</b> ${esc(L.h1[1])}`; $('shot').alt = L.saveAlt;
   $('sets').innerHTML = ['music', 'voice', 'sounds', 'inside'].map(k => `<button class="set" role="switch" data-k="${k}" aria-checked="${S[k]}"><span>${esc(L[k])}${k === 'inside' ? `<small>${esc(L.insideInfo)}</small>` : ''}</span><i></i></button>`).join('');
   $('man').innerHTML = L.man.map(([a, b]) => `<h3>${esc(a)}</h3><p>${esc(b)}</p>`).join(''); $('lic').textContent = LEGAL[S.lang]; $('ofl').textContent = LEGAL.ofl; $('ver').textContent = 'v' + VERSION;
-  $('aSite').href = 'https://wolmuti.com/' + { it: 'it/giochi/', en: 'en/games/', fr: 'fr/jeux/', pt: 'pt/jogos/', es: 'es/juegos/' }[S.lang];
+  if (APP) $('aSite').href = 'https://wolmuti.com/' + { it: 'it/giochi/', en: 'en/games/', fr: 'fr/jeux/', pt: 'pt/jogos/', es: 'es/juegos/' }[S.lang];
+  for (const a of document.querySelectorAll('.toSite')) a.href = `https://wolmuti.com/${S.lang}/`;
   const info = `${L.title} ${VERSION}\n${navigator.userAgent}\n${innerWidth}x${innerHeight} · ${S.lang}`; $('bugData').textContent = info; $('aMail').href = `mailto:support@wolmuti.com?subject=${encodeURIComponent(L.title)}&body=${encodeURIComponent('\n\n' + info)}`; $('msg').textContent = '';
   bars(); if (screen === 'play') { taleShow(); paper.setAttribute('aria-label', L.paper.replace('{name}', nameOf(pic))); }
 }
 $('lang').innerHTML = Object.entries(LANGS).map(([k, v]) => `<option value="${k}">${v.name}</option>`).join(''); $('lang').value = S.lang;
 $('lang').onchange = () => { S.lang = $('lang').value; store(); hush(); texts(); if (screen === 'pick') goPick(); };
 $('sets').onclick = e => { const b = e.target.closest('.set'); if (!b) return; const k = b.dataset.k; S[k] = !S[k]; b.setAttribute('aria-checked', S[k]); store(); audio(); vol(); if (k === 'voice') hush(); pop(); };
+// «Torna al sito» (policy 40): solo nel browser. Prima di uscire si salva il disegno, al massimo in 4 secondi.
+if (APP) document.querySelectorAll('.toSite').forEach(a => { (a.closest('.out') || a).remove(); }); else $('aSite').remove();
+let leaving = false;
+document.querySelectorAll('.toSite').forEach(a => { a.onclick = async e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); if (leaving) return; leaving = true; up(); hush(); await Promise.race([keep(), new Promise(ok => setTimeout(ok, 4000))]); leaving = false; location.href = a.href; }; });
 const menu = () => { up(); hush(); audio(); texts(); $('dMenu').showModal(); };
 document.querySelectorAll('.bGrown').forEach(b => { b.onclick = menu; });
 document.querySelectorAll('[data-x]').forEach(b => { b.onclick = () => b.closest('dialog').close(); });

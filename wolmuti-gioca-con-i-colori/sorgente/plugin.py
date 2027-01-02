@@ -1,7 +1,7 @@
 """Crea il plugin WordPress del gioco, con la stessa struttura di quello di Wolmuti Attack (passare la cartella del plugin di riferimento)."""
 import json,pathlib,re,shutil,sys,zipfile,hashlib
 from PIL import Image
-D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V='0.1.3';P='0.1.5';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
+D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V=P='0.1.6';A='0.1.3';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
 shutil.rmtree(D/'plugin',ignore_errors=True);(O/'schermate').mkdir(parents=True);(O/'licenza').mkdir()
 T=json.loads((RIF/'testi.json').read_text());G={l:json.loads((D/f'src/lang/{l}.json').read_text()) for l in T}
 X={
@@ -58,7 +58,8 @@ COME=dict(it='Dopo il download apri il file: Android ti chiede di consentire l�
  es='Después de la descarga abre el archivo: Android te pide que permitas la instalación desde esta fuente. Una versión nueva conserva dibujos y ajustes. Los dibujos del navegador y los de la app van por separado.')
 APPNEWS=dict(it='App per Android: funziona senza internet e salva i disegni fra le foto.',en='Android app: it works offline and saves pictures to your photos.',fr='Application Android : elle fonctionne sans internet et enregistre les dessins dans les photos.',pt='App para Android: funciona sem internet e guarda os desenhos nas fotografias.',es='App para Android: funciona sin internet y guarda los dibujos en las fotos.')
 # Versioni dopo la prima: versione, giorno, che cosa c'è di nuovo in ogni lingua
-DOPO=[('0.1.3',dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027'))]
+VOCENEWS={'it': 'Wolmuti ha una voce nuova, più naturale e allegra, in tutte e cinque le lingue.', 'en': 'Wolmuti has a new voice, more natural and cheerful, in all five languages.', 'fr': 'Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.', 'pt': 'O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.', 'es': 'Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.'}
+DOPO=[(V,dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027')),('0.1.3',dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027'))]
 COMP='''VOCI / VOICES
 Italiano: voce «Luna» (Natural, Measured and Confident), modello Eleven v4, di ElevenLabs Inc. (https://elevenlabs.io). Audio creato con un abbonamento a pagamento, secondo le condizioni di ElevenLabs.
 English, français, português, español: Supertonic 3, Supertone Inc. (https://huggingface.co/Supertone/supertonic-3), modello con licenza OpenRAIL-M, codice MIT. Nel gioco c'è solo l'audio, non il modello.
@@ -71,7 +72,7 @@ out={}
 for l,x in X.items():
     a=T[l];assert len(x['desc'])<160,(l,len(x['desc']));e=lambda s:re.sub(r' ([?!:;])','\u00a0\\1',s) if l=='fr' else s
     c=a['cards'];c[0][0]=dict(it='Che cosa c’è nel gioco',en='What’s in the game',fr='Ce qu’il y a dans le jeu',pt='O que há no jogo',es='Qué hay en el juego')[l];cards=[[c[i][0],e(x[f'c{i}'])] for i in range(4)]+[c[4]]
-    out[l]={k:a[k] for k in KEEP}|dict(date=DOPO[0][1][l],title=G[l]['title'],slug=x['slug'],desc=x['desc'],intro=e(x['intro']),cards=cards,pctext=e(x['pct']),how=e(COME[l]),alts=x['alts'],manual=G[l]['man']+[x['voice'],a['manual'][-1]],news=[[v,g[l],[e(APPNEWS[l]),e(G[l]['news'])],[],[]] for v,g in DOPO]+[['0.1.0',a['date'],[e(n) for n in x['news']],[],[]]])
+    out[l]={k:a[k] for k in KEEP}|dict(date=DOPO[0][1][l],title=G[l]['title'],slug=x['slug'],desc=x['desc'],intro=e(x['intro']),cards=cards,pctext=e(x['pct']),how=e(COME[l]),alts=x['alts'],manual=G[l]['man']+[x['voice'],a['manual'][-1]],news=[[v,g[l],[e(G[l]['news'])] if v==V else [e(APPNEWS[l]),e(VOCENEWS[l])],[],[]] for v,g in DOPO]+[['0.1.0',a['date'],[e(n) for n in x['news']],[],[]]])
 assert len({tuple(sorted(v)) for v in out.values()})==1
 assert not re.search(r'\bb[eê]ta\b',json.dumps(out,ensure_ascii=False),re.I)
 (O/'testi.json').write_text(json.dumps(out,ensure_ascii=False,indent=1))
@@ -93,6 +94,11 @@ p=re.sub(r"Il gioco \"Wolmuti Attack\".*?I testi","Il gioco da colorare \"Wolmut
 p=p.replace('WOLMUTI_ATK','WOLMUTI_COL').replace('wolmuti_atk','wolmuti_col').replace('wolmuti_attack','wolmuti_colori').replace('wolmuti-attack',N).replace('Wolmuti Attack','Wolmuti gioca con i colori').replace('0.1.0-beta.7',V)
 p,quanti=re.subn(r' <span class="wd-beta"[^>]*>BETA</span>','',p) # niente scritta BETA nei giochi (Alex, 2027-01-02)
 assert quanti==1 and 'BETA' not in p
+# l'app Android ha il suo numero (A): la pagina può cambiare senza rifarla
+k="const WOLMUTI_COL_VERSION = '"+V+"';";assert p.count(k)==1;p=p.replace(k,k+"\nconst WOLMUTI_COL_APP = '"+A+"';")
+i=p.index('function wolmuti_col_apk(');j=p.index("status_header( 200 );",i);p=p[:i]+p[i:j].replace('WOLMUTI_COL_VERSION','WOLMUTI_COL_APP')+p[j:]
+i=p.index('$apk  = wolmuti_col_apk();');j=p.index("$t['how']",i);p=p[:i]+p[i:j].replace('WOLMUTI_COL_VERSION','WOLMUTI_COL_APP')+p[j:]
+assert p.count('WOLMUTI_COL_APP')==6,p.count('WOLMUTI_COL_APP')
 p=p.replace('* Version: '+V,'* Version: '+P,1);assert 'attack' not in p.lower() and p.count('* Version: '+P)==1
 # il server fa tenere le immagini al browser per 2 giorni: la versione nell'indirizzo fa vedere subito quelle nuove
 for a,n in (("'icona.png', __FILE__ )",1),("'.jpg', __FILE__ )",2),("'.webp', __FILE__ )",1)): assert p.count(a)==n,a;p=p.replace(a,a+f" . '?v={P}'")
@@ -109,16 +115,16 @@ R=D/'rilascio'/P;shutil.rmtree(R,ignore_errors=True);R.mkdir(parents=True);z=R/f
 with zipfile.ZipFile(z,'w',zipfile.ZIP_DEFLATED) as f:
     for q in sorted(O.rglob('*')):
         if q.is_file(): f.write(q,q.relative_to(O.parent))
-shutil.copytree(O/'licenza',R/'licenza');za=R/f'{N}-app-{V}-wordpress.zip';A=f'{N}-app'
+shutil.copytree(O/'licenza',R/'licenza');za=R/f'{N}-app-{A}-wordpress.zip';AN=f'{N}-app'
 testa=f"""<?php
 /**
  * Plugin Name: Wolmuti gioca con i colori - app Android
  * Description: Contiene solo il file dell'app Android, che la pagina del gioco fa scaricare. Serve il plugin "Wolmuti gioca con i colori".
- * Version: {V}
+ * Version: {A}
  * Author: Wolmuti
  * Author URI: https://wolmuti.com
  * License: vedi licenza/it.txt nel plugin del gioco
  */
 """
-with zipfile.ZipFile(za,'w') as f: f.writestr(f'{A}/{A}.php',testa);f.write(D/f'rilascio/android-{V}/{N}-{V}.apk',f'{A}/{N}-{V}.apk')
+with zipfile.ZipFile(za,'w') as f: f.writestr(f'{AN}/{AN}.php',testa);f.write(D/f'rilascio/android-{A}/{N}-{A}.apk',f'{AN}/{N}-{A}.apk')
 (R/'SHA256SUMS.txt').write_text(''.join(f'{hashlib.sha256(q.read_bytes()).hexdigest()}  {q.name}\n' for q in (z,za)));print(z.stat().st_size//1024,'KB')
