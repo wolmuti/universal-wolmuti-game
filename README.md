@@ -238,65 +238,65 @@ Leer la licencia: [licenza/es.txt](wolmuti-attack/0.1.0-beta.9/licenza/es.txt) �
 
 # Wolmuti gioca con i colori
 
-## Italiano: Wolmuti gioca con i colori (BETA)
+## Italiano: Wolmuti gioca con i colori
 
 Disegni bianchi da colorare con matite, pastelli e pennarelli, mentre Wolmuti racconta le sue storie. Gioco gratuito dai 3 anni, nel browser.
 
 https://wolmuti.com/it/wolmuti-gioca-con-i-colori/
 
-**Novità 0.1.0-beta.1**
+**Novità 0.1.3**
 
-- Aggiunto: Prima versione pubblica: 89 disegni in 11 temi e un foglio libero. Otto modi di colorare e il colore che resta dentro le righe. Una storia di Wolmuti per ogni disegno e una musichetta originale. I disegni si salvano da soli sul dispositivo e si riprendono quando vuoi. Cinque lingue; si colora con il dito, con il mouse e con la tastiera.
+- Aggiunto: Wolmuti ha una voce nuova, più naturale e allegra, in tutte e cinque le lingue.
 
-Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
 
-## English: Wolmuti Plays with Colours (BETA)
+## English: Wolmuti Plays with Colours
 
 White pictures to colour with pencils, crayons and markers while Wolmuti tells his stories. Free game for ages 3 and up, in the browser.
 
 https://wolmuti.com/en/wolmuti-plays-with-colours/
 
-**What’s new 0.1.0-beta.1**
+**What’s new 0.1.3**
 
-- Added: First public version: 89 pictures in 11 themes and a blank page. Eight ways to colour, and colour that stays inside the lines. A Wolmuti story for every picture and an original tune. Pictures save themselves on the device, so you can carry on whenever you like. Five languages; colour with your finger, the mouse or the keyboard.
+- Added: Wolmuti has a new voice, more natural and cheerful, in all five languages.
 
-Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
 
-## Français: Wolmuti joue avec les couleurs (BETA)
+## Français: Wolmuti joue avec les couleurs
 
 Des dessins blancs à colorier aux crayons et aux feutres pendant que Wolmuti raconte ses histoires. Jeu gratuit dès 3 ans, dans le navigateur.
 
 https://wolmuti.com/fr/wolmuti-joue-avec-les-couleurs/
 
-**Nouveautés 0.1.0-beta.1**
+**Nouveautés 0.1.3**
 
-- Ajouté: Première version publique : 89 dessins dans 11 thèmes et une feuille libre. Huit façons de colorier, et la couleur reste dans les lignes. Une histoire de Wolmuti pour chaque dessin et une musique originale. Les dessins s’enregistrent tout seuls sur l’appareil : on continue quand on veut. Cinq langues ; on colorie au doigt, à la souris ou au clavier.
+- Ajouté: Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.
 
-Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
 
-## Português: Wolmuti brinca com as cores (BETA)
+## Português: Wolmuti brinca com as cores
 
 Desenhos brancos para colorir com lápis e marcadores enquanto o Wolmuti conta as suas histórias. Jogo gratuito a partir dos 3 anos, no navegador.
 
 https://wolmuti.com/pt/wolmuti-brinca-com-as-cores/
 
-**Novidades 0.1.0-beta.1**
+**Novidades 0.1.3**
 
-- Adicionado: Primeira versão pública: 89 desenhos em 11 temas e uma folha livre. Oito formas de colorir, e a cor fica dentro das linhas. Uma história do Wolmuti para cada desenho e uma música original. Os desenhos guardam-se sozinhos no dispositivo e continuas quando quiseres. Cinco línguas; pinta-se com o dedo, com o rato ou com o teclado.
+- Adicionado: O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.
 
-Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
 
-## Español: Wolmuti juega con los colores (BETA)
+## Español: Wolmuti juega con los colores
 
 Dibujos blancos para colorear con lápices y rotuladores mientras Wolmuti cuenta sus historias. Juego gratuito a partir de 3 años, en el navegador.
 
 https://wolmuti.com/es/wolmuti-juega-con-los-colores/
 
-**Novedades 0.1.0-beta.1**
+**Novedades 0.1.3**
 
-- Añadido: Primera versión pública: 89 dibujos en 11 temas y una hoja libre. Ocho formas de colorear, y el color se queda dentro de las líneas. Un cuento de Wolmuti para cada dibujo y una música original. Los dibujos se guardan solos en el dispositivo y sigues cuando quieras. Cinco idiomas; se colorea con el dedo, con el ratón o con el teclado.
+- Añadido: Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.
 
-Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.0-beta.1/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.3/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.3/SHA256SUMS.txt)
 
 ---
 
