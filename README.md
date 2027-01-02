@@ -8,6 +8,10 @@ Prima si chiamava «Il mondo al contrario».
 
 https://wolmuti.com/it/mondo-al-rovescio/
 
+**Novità 1.4.2**
+
+- Aggiunto: nella versione web, voce «Torna al sito» nel menu di pausa, in tutte le lingue: i progressi si salvano prima di uscire.
+
 **Novità 1.4.1**
 
 - Modificato: all’avvio si legge subito «Wolmuti Games», prima del titolo, nel gioco e nelle anteprime, in tutte le lingue.
@@ -18,7 +22,7 @@ https://wolmuti.com/it/mondo-al-rovescio/
 - Modificato: nuovo nome: «Wolmuti e il mondo al rovescio»; pulsanti principali con il blu di Wolmuti.
 - Risolto: i collegamenti al sito seguono la lingua scelta; la punteggiatura francese non va più a capo da sola.
 
-Leggi la licenza: [licenza/it.txt](mondo-al-rovescio/1.4.1/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.1/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](mondo-al-rovescio/1.4.2/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
 
 ## English: Wolmuti’s Back-to-Front World
 
@@ -27,6 +31,10 @@ Every world has one absurd rule: work it out and bring Wolmuti home. Free game f
 Formerly “The upside-down world”.
 
 https://wolmuti.com/en/back-to-front-world/
+
+**What’s new 1.4.2**
+
+- Added: in the web version, “Back to the site” in the pause menu, in every language: your progress is saved before you leave.
 
 **What’s new 1.4.1**
 
@@ -38,7 +46,7 @@ https://wolmuti.com/en/back-to-front-world/
 - Changed: new name: “Wolmuti’s Back-to-Front World”; main buttons in Wolmuti blue.
 - Fixed: links to the site follow the language you choose; French punctuation no longer wraps on its own.
 
-Read the licence: [licenza/en.txt](mondo-al-rovescio/1.4.1/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](mondo-al-rovescio/1.4.1/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](mondo-al-rovescio/1.4.2/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
 
 ## Français: Wolmuti, le monde tête en bas
 
@@ -47,6 +55,10 @@ Chaque monde a une règle absurde : découvre-la et ramène Wolmuti chez lui. J
 Auparavant « Le monde à l’envers ».
 
 https://wolmuti.com/fr/monde-tete-en-bas/
+
+**Nouveautés 1.4.2**
+
+- Ajouté: dans la version web, « Retour au site » dans le menu de pause, dans toutes les langues : la progression est enregistrée avant de quitter.
 
 **Nouveautés 1.4.1**
 
@@ -58,7 +70,7 @@ https://wolmuti.com/fr/monde-tete-en-bas/
 - Modifié: nouveau nom : « Wolmuti, le monde tête en bas »; boutons principaux au bleu de Wolmuti.
 - Corrigé: les liens vers le site suivent la langue choisie; la ponctuation française ne passe plus seule à la ligne.
 
-Lire la licence: [licenza/fr.txt](mondo-al-rovescio/1.4.1/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.1/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](mondo-al-rovescio/1.4.2/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
 
 ## Português: Wolmuti e o mundo às avessas
 
@@ -67,6 +79,10 @@ Cada mundo tem uma regra absurda: descubra-a e leve Wolmuti para casa. Jogo grat
 Antes chamava-se «O mundo ao contrário».
 
 https://wolmuti.com/pt/mundo-as-avessas/
+
+**Novidades 1.4.2**
+
+- Adicionado: na versão web, opção «Voltar ao site» no menu de pausa, em todas as línguas: o progresso é guardado antes de sair.
 
 **Novidades 1.4.1**
 
@@ -78,7 +94,7 @@ https://wolmuti.com/pt/mundo-as-avessas/
 - Alterado: novo nome: «Wolmuti e o mundo às avessas»; botões principais com o azul da Wolmuti.
 - Corrigido: as ligações ao site seguem a língua escolhida; a pontuação francesa já não passa sozinha para outra linha.
 
-Ler a licença: [licenza/pt.txt](mondo-al-rovescio/1.4.1/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.1/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](mondo-al-rovescio/1.4.2/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
 
 ## Español: Wolmuti, el mundo patas arriba
 
@@ -87,6 +103,10 @@ Cada mundo tiene una regla absurda: descúbrela y lleva a Wolmuti a casa. Juego 
 Antes se llamaba «El mundo al revés».
 
 https://wolmuti.com/es/mundo-patas-arriba/
+
+**Novedades 1.4.2**
+
+- Añadido: en la versión web, opción «Volver al sitio» en el menú de pausa, en todos los idiomas: el progreso se guarda antes de salir.
 
 **Novedades 1.4.1**
 
@@ -98,7 +118,7 @@ https://wolmuti.com/es/mundo-patas-arriba/
 - Cambiado: nuevo nombre: «Wolmuti, el mundo patas arriba»; botones principales con el azul de Wolmuti.
 - Corregido: los enlaces al sitio siguen el idioma elegido; la puntuación francesa ya no pasa sola a otra línea.
 
-Leer la licencia: [licenza/es.txt](mondo-al-rovescio/1.4.1/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.1/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](mondo-al-rovescio/1.4.2/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
 
 ---
 
