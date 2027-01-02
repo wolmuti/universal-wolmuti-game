@@ -1,6 +1,6 @@
-const {chromium}=require('playwright');const only=process.argv[2];
-(async()=>{const b=await chromium.launch();
-await Promise.all((only?[only]:['it','en','fr','pt','es']).map(async l=>{const c=await b.newContext({viewport:{width:1200,height:630},locale:l});const p=await c.newPage();await p.goto('file://'+__dirname+'/out/index.html');await p.waitForTimeout(700);
+const {chromium}=require('/opt/node-tools/node_modules/playwright');const only=process.argv[2];
+(async()=>{const W=await require('./server.js')(__dirname+'/out');const b=await chromium.launch();
+await Promise.all((only?[only]:['it','en','fr','pt','es']).map(async l=>{const c=await b.newContext({viewport:{width:1200,height:630},locale:l});const p=await c.newPage();await p.goto(W.url);await p.waitForTimeout(700);
 await p.screenshot({path:`shots/anteprima-${l}.png`});await p.setViewportSize({width:1280,height:720});await p.waitForTimeout(400);await p.screenshot({path:`shots/${l}-1.png`});
 await p.click('#bPlay');await p.waitForTimeout(400);await p.click('#themes [data-id=animals]');await p.waitForTimeout(500);await p.screenshot({path:`shots/${l}-2.png`});
 let n=3;for(const [th,id,tool,keep] of [['dinos','trex','crayon',.72],['sea','octopus','fill',.85],['party','easteregg','marker',.8]]){
@@ -12,4 +12,4 @@ let n=3;for(const [th,id,tool,keep] of [['dinos','trex','crayon',.72],['sea','oc
  await p.click('#tools [data-i=fill]');let i=0;for(const r of todo.r){if(i++/todo.r.length>keep)break;if(r.c[3]<9&&tool!=='fill')continue;const c=r.c[3]<9?[200,235,255]:r.c;let bi=0,bd=1e9;COL.forEach((h,j)=>{if(!/^#/.test(h)||(j>13&&j<17))return;const d=rgb(h).reduce((s,v,k)=>s+(v-c[k])**2,0);if(d<bd){bd=d;bi=j}});await p.click(`#colors [data-i="${bi}"]`);await p.mouse.click(...at(...r.q));}
  await p.click('#colors [data-i="17"]');await p.click('#tools [data-i=glitter]');await p.mouse.move(...at(60,80));await p.mouse.down();for(let k=0;k<9;k++)await p.mouse.move(...at(60+k*35,80+(k%2)*60),{steps:4});await p.mouse.up();
  await p.click('#tools [data-i='+tool+']');await p.waitForTimeout(700);await p.screenshot({path:`shots/${l}-${n++}.png`});}
-await c.close();}));await b.close()})()
+await c.close();}));await b.close();W.close()})()

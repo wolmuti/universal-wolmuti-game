@@ -93,7 +93,7 @@
  "sounds": "Sons",
  "inside": "Ficar dentro das linhas",
  "insideInfo": "A cor não sai da parte tocada. Desliga para colorir em todo o lado.",
- "noVoice": "Este dispositivo não tem uma voz portuguesa: as histórias leem-se no balão.",
+ "noVoice": "A voz não carregou: as histórias leem-se no balão.",
  "settings": "Definições",
  "language": "Idioma",
  "manual": "Manual",
@@ -125,11 +125,11 @@
    "Guardam-se sozinhos neste dispositivo e não saem daqui. Para teres um nas fotografias, usa «Guardar»."
   ]
  ],
- "newsTitle": "Novidades da versão 0.1.0-beta.1",
- "news": "Primeira versão de teste: 89 desenhos em 11 temas, folha livre, 8 formas de colorir, uma história para cada desenho, música original e cinco línguas.",
- "info": "Idade recomendada: a partir dos 3 anos, com um adulto por perto. Sem publicidade, sem compras, sem recolha de dados. Imaginado por nós, realizado com IA: código, desenhos, histórias e música.",
+ "newsTitle": "Novidades da versão 0.1.3",
+ "news": "O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.",
+ "info": "Idade recomendada: a partir dos 3 anos, com um adulto por perto. Sem publicidade, sem compras, sem recolha de dados. Imaginado por nós, realizado com IA: código, desenhos, histórias, voz e música.",
  "parts": "Componentes",
- "partsInfo": "Tipos de letra Montserrat e Inter, com licença SIL Open Font License 1.1. O resto é original.",
+ "partsInfo": "Tipos de letra Montserrat e Inter, com licença SIL Open Font License 1.1. Voz italiana: «Luna» da ElevenLabs. Voz nas outras línguas: Supertonic 3 da Supertone Inc. (modelo com licença OpenRAIL-M). As vozes são criadas com IA, não lidas por uma pessoa. O resto é original.",
  "licence": "Licença de utilização",
  "ofl": "Texto da licença dos tipos de letra",
  "bugInfo": "Escreve para support@wolmuti.com e junta estas linhas. Nada é enviado sozinho: és tu que lês e envias.",
@@ -652,5 +652,9 @@
    "Com seis cubos fiz um castelo. Caiu, e então fiz um comboio. Caiu, e então fiz um dragão!",
    "Com os cubos nunca se erra."
   ]
- }
+ },
+ "appSave": "Guardar nas fotografias",
+ "appInfo": "O desenho fica guardado nas fotografias deste dispositivo. Se o telefone perguntar onde, escolhe uma pasta.",
+ "appSaved": "Feito: o desenho está guardado.",
+ "appFail": "Não consegui guardá-lo. O desenho continua aqui: tenta outra vez."
 }

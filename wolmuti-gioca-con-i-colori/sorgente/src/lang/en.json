@@ -93,7 +93,7 @@
  "sounds": "Sounds",
  "inside": "Stay inside the lines",
  "insideInfo": "The colour stays in the part you touch. Turn it off to colour everywhere.",
- "noVoice": "This device has no English voice, so you can read the stories in the speech bubble.",
+ "noVoice": "The voice did not load, so you can read the stories in the speech bubble.",
  "settings": "Settings",
  "language": "Language",
  "manual": "Manual",
@@ -125,11 +125,11 @@
    "They are saved automatically on this device and never leave it. To keep one in your photos, use “Save”."
   ]
  ],
- "newsTitle": "New in version 0.1.0-beta.1",
- "news": "First test version: 89 pictures in 11 themes, a blank sheet, 8 ways to colour, a story for every picture, original music and five languages.",
- "info": "Recommended age: 3 and up, with an adult nearby. No advertising, no purchases, no data collected. Imagined by us, made with AI: code, drawings, stories and music.",
+ "newsTitle": "New in version 0.1.3",
+ "news": "Wolmuti has a new voice, more natural and cheerful, in all five languages.",
+ "info": "Recommended age: 3 and up, with an adult nearby. No advertising, no purchases, no data collected. Imagined by us, made with AI: code, drawings, stories, voice and music.",
  "parts": "Components",
- "partsInfo": "Montserrat and Inter fonts, under the SIL Open Font License 1.1. Everything else is original.",
+ "partsInfo": "Montserrat and Inter fonts, under the SIL Open Font License 1.1. Italian voice: “Luna” by ElevenLabs. Voice in the other languages: Supertonic 3 by Supertone Inc. (model under the OpenRAIL-M licence). The voices are made with AI, not read by a person. Everything else is original.",
  "licence": "Licence",
  "ofl": "Font licence text",
  "bugInfo": "Write to support@wolmuti.com and add these lines. Nothing is sent automatically: you read it and you send it.",
@@ -652,5 +652,9 @@
    "I built a castle with six blocks. It fell down, so I built a train. It fell down, so I built a dragon!",
    "With blocks you can never go wrong."
   ]
- }
+ },
+ "appSave": "Save to photos",
+ "appInfo": "The picture is saved to the photos on this device. If the phone asks where, choose a folder.",
+ "appSaved": "Done: the picture is saved.",
+ "appFail": "I couldn’t save it. Your picture is still here: try again."
 }

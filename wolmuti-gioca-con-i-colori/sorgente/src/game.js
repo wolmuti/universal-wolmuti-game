@@ -1,5 +1,5 @@
 // ---------- Impostazioni e testi ----------
-const $ = id => document.getElementById(id), VERSION = '0.1.0-beta.1', N = 1000;
+const $ = id => document.getElementById(id), VERSION = '0.1.3', N = 1000;
 const KEY = 'wolmuti-colori';
 const S = { lang: '', music: true, voice: true, sounds: true, inside: true, color: 0, tool: 'crayon', size: 1, stamp: 'star', theme: 'animals' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { /* senza memoria si gioca lo stesso */ }
@@ -60,11 +60,11 @@ function frame(ms) {
 }
 
 // ---------- Musica e suoni, composti per questo gioco ----------
-let AC, bus, fx, nextT = 0, beat = 0;
+let AC, bus, fx, vx, nextT = 0, beat = 0;
 const hz = n => 440 * 2 ** ((n - 69) / 12);
 function audio() {
   try {
-    if (!AC) { AC = new (window.AudioContext || window.webkitAudioContext)(); bus = AC.createGain(); bus.gain.value = 0; bus.connect(AC.destination); fx = AC.createGain(); fx.gain.value = .5; fx.connect(AC.destination); nextT = AC.currentTime + .15; }
+    if (!AC) { AC = new (window.AudioContext || window.webkitAudioContext)(); bus = AC.createGain(); bus.gain.value = 0; bus.connect(AC.destination); fx = AC.createGain(); fx.gain.value = .5; fx.connect(AC.destination); vx = AC.createGain(); vx.connect(AC.destination); nextT = AC.currentTime + .15; }
     if (AC.state !== 'running') AC.resume().catch(() => {}); vol();
   } catch (e) { /* senza audio si gioca lo stesso */ }
 }
@@ -92,14 +92,33 @@ const pop = (n = 72, d = .14) => { if (AC && S.sounds && AC.state === 'running')
 const chime = () => [72, 76, 79, 84].forEach((n, i) => { if (AC && S.sounds && AC.state === 'running') note(fx, hz(n), AC.currentTime + i * .09, .4, 'sine', .22); });
 
 // ---------- Wolmuti racconta ----------
-const synth = window.speechSynthesis, ORDER = THEMES.flatMap(t => t.list);
+// Nell'app Android la voce e il salvataggio passano da window.WolmutiApp (app/src/Gioco.java); nel browser non c'è.
+const APP = window.WolmutiApp; let said = null, saidN = 0; const voicesReady = [];
+class AppTalk { constructor(t) { this.text = t; } }
+const Talk = APP ? AppTalk : window.SpeechSynthesisUtterance;
+const appVoice = { getVoices: () => JSON.parse(APP.voices()), speak(u) { said = u; APP.speak(String(++saidN), u.text, u.voice.name, u.rate, u.pitch); }, cancel() { said = null; APP.hush(); }, addEventListener(n, f) { voicesReady.push(f); } };
+window.__app = (what, x) => {
+  if (what === 'voices') voicesReady.forEach(f => f());
+  else if ((what === 'end' || what === 'error') && said && x === String(saidN)) { const u = said; said = null; const f = what === 'end' ? u.onend : u.onerror; if (f) f(); }
+  else if (what === 'saved' || what === 'failed') { $('saveMsg').textContent = tr(what === 'saved' ? 'appSaved' : 'appFail'); $('aDown').hidden = what === 'saved'; }
+};
+// Tasto Indietro di Android: chiude la finestra, poi torna ai disegni, poi all'inizio; false = si esce.
+window.__back = () => { const d = [...document.querySelectorAll('dialog[open]')].pop(); if (d) d.close(); else if (screen === 'play') goPick(); else if (screen === 'pick') goHome(); else return false; return true; };
+const synth = APP ? appVoice : window.speechSynthesis, ORDER = THEMES.flatMap(t => t.list);
 let tale = { id: 'cat', i: 0, on: false }, timer = 0, utter = null;
-// Solo voci che stanno sul dispositivo: nessun testo parte verso internet.
+// Storie registrate: un file per storia in voci/<lingua>/. TIMES = inizio e durata di ogni frase, in centesimi di secondo.
+const VOCI = document.querySelector('meta[name=voci]').content, clips = new Map(); let heard = null, turn = 0;
+function recorded(id) {
+  const k = S.lang + '/' + id; if (clips.has(k)) return clips.get(k);
+  const p = Promise.race([fetch(`${VOCI}${k}.mp3?v=${VERSION}`).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }).then(b => AC.decodeAudioData(b)), new Promise((ok, no) => setTimeout(no, 9000))]);
+  clips.set(k, p); p.catch(() => { if (clips.get(k) === p) clips.delete(k); }); if (clips.size > 2) clips.delete(clips.keys().next().value); return p;
+}
+// Riserva se una registrazione non si carica. Solo voci che stanno sul dispositivo: nessun testo parte verso internet.
 function voice() {
   if (!synth) return null; const all = synth.getVoices().filter(v => v.localService && v.lang.slice(0, 2).toLowerCase() === S.lang), want = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', pt: 'pt-PT', es: 'es-ES' }[S.lang];
   return all.find(v => v.lang.replace('_', '-') === want && v.default) || all.find(v => v.lang.replace('_', '-') === want) || all[0] || null;
 }
-function hush() { clearTimeout(timer); if (utter) { utter.onend = utter.onerror = null; utter = null; if (synth) synth.cancel(); } talking = false; vol(); }
+function hush() { turn++; clearTimeout(timer); if (heard) { heard.onended = null; try { heard.stop(); } catch (e) { /* non ancora partita */ } heard = null; } if (utter) { utter.onend = utter.onerror = null; utter = null; if (synth) synth.cancel(); } talking = false; vol(); }
 function taleShow() {
   const s = tr('stories')[tale.id]; $('taleName').textContent = s[0]; $('taleText').textContent = s[Math.max(1, tale.i)]; $('bubble').scrollTop = 0;
   $('bTale').classList.toggle('off', !tale.on); $('bTale').setAttribute('aria-label', tr(tale.on ? 'pause' : 'resume')); $('bTale').title = tr(tale.on ? 'pause' : 'resume');
@@ -108,15 +127,23 @@ function say() {
   hush(); const s = tr('stories')[tale.id]; if (!tale.on || screen !== 'play') return taleShow();
   taleShow(); const text = s[tale.i], read = 1800 + text.length * 75; talking = true; vol();
   const after = () => { talking = false; vol(); clearTimeout(timer); timer = setTimeout(() => { if (tale.i < s.length - 1) { tale.i++; say(); } else if ((tale.n || 0) < 3) { const n = (tale.n || 0) + 1; joyUntil = performance.now() + 1500; timer = setTimeout(() => { const on = tale.on; if (on) { tale = { id: ORDER[(ORDER.indexOf(tale.id) + 1) % (ORDER.length - 1)], i: 1, on, n }; say(); } }, 5000); } else { tale.on = false; tale.i = 1; $('bTale').classList.add('off'); $('bTale').setAttribute('aria-label', tr('resume')); joyUntil = performance.now() + 1500; } }, 1300); };
-  const v = S.voice && voice();
+  const t = TIMES[S.lang][tale.id], now = turn;
+  if (!S.voice) { timer = setTimeout(after, read); return; }
+  if (!AC || !t) return device(text, after, read);
+  recorded(tale.id).then(b => {
+    if (now !== turn) return; $('noVoice').hidden = true; const c = heard = AC.createBufferSource(), j = (tale.i - 1) * 2; c.buffer = b; c.connect(vx);
+    c.onended = () => { if (heard === c) { heard = null; after(); } }; c.start(0, t[j] / 100, t[j + 1] / 100);
+  }, () => { if (now === turn) device(text, after, read); });
+}
+function device(text, after, read) {
+  const v = voice(); $('noVoice').hidden = !!v;
   if (!v) { timer = setTimeout(after, read); return; }
-  const u = utter = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = .9; u.pitch = 1.25;
+  const u = utter = new Talk(text); u.voice = v; u.lang = v.lang; u.rate = .9; u.pitch = 1.25;
   u.onend = () => { if (utter === u) { utter = null; after(); } };
   u.onerror = () => { if (utter === u) { utter = null; timer = setTimeout(after, read); } };
   synth.speak(u);
 }
 function tell(id) { tale = { id, i: 1, on: true }; say(); }
-if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', () => { $('noVoice').hidden = !!voice(); });
 
 // ---------- Foglio ----------
 const paint = $('cPaint').getContext('2d', { willReadFrequently: true }), live = $('cLive').getContext('2d');
@@ -285,6 +312,7 @@ for (const [box, k, num] of [['colors', 'color', 1], ['tools', 'tool'], ['sizes'
   $(box).addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const l = [...$(box).children], n = l[(l.indexOf(document.activeElement) + d + l.length) % l.length]; set(n); n.focus(); });
 }
 // ---------- Testi, menu, finestre ----------
+if (APP) { $('saveInfo').dataset.t = 'appInfo'; $('aDown').dataset.t = 'appSave'; }
 function texts() {
   const L = LANGS[S.lang]; document.documentElement.lang = S.lang; document.title = L.title;
   document.querySelectorAll('[data-t]').forEach(e => { e.textContent = L[e.dataset.t]; }); document.querySelectorAll('[data-l]').forEach(e => { e.setAttribute('aria-label', L[e.dataset.l]); e.title = L[e.dataset.l]; });
@@ -293,7 +321,7 @@ function texts() {
   $('man').innerHTML = L.man.map(([a, b]) => `<h3>${esc(a)}</h3><p>${esc(b)}</p>`).join(''); $('lic').textContent = LEGAL[S.lang]; $('ofl').textContent = LEGAL.ofl; $('ver').textContent = 'v' + VERSION;
   $('aSite').href = 'https://wolmuti.com/' + { it: 'it/giochi/', en: 'en/games/', fr: 'fr/jeux/', pt: 'pt/jogos/', es: 'es/juegos/' }[S.lang];
   const info = `${L.title} ${VERSION}\n${navigator.userAgent}\n${innerWidth}x${innerHeight} · ${S.lang}`; $('bugData').textContent = info; $('aMail').href = `mailto:support@wolmuti.com?subject=${encodeURIComponent(L.title)}&body=${encodeURIComponent('\n\n' + info)}`; $('msg').textContent = '';
-  $('noVoice').hidden = !!voice(); bars(); if (screen === 'play') { taleShow(); paper.setAttribute('aria-label', L.paper.replace('{name}', nameOf(pic))); }
+  bars(); if (screen === 'play') { taleShow(); paper.setAttribute('aria-label', L.paper.replace('{name}', nameOf(pic))); }
 }
 $('lang').innerHTML = Object.entries(LANGS).map(([k, v]) => `<option value="${k}">${v.name}</option>`).join(''); $('lang').value = S.lang;
 $('lang').onchange = () => { S.lang = $('lang').value; store(); hush(); texts(); if (screen === 'pick') goPick(); };
@@ -313,14 +341,15 @@ $('bClear').onclick = () => { hush(); $('dClear').showModal(); }; $('bNo').oncli
 $('bYes').onclick = () => { snap(undo); redo = []; paint.clearRect(0, 0, N, N); blankPaint = true; saveSoon(); buttons(); $('dClear').close(); };
 $('bSave').onclick = () => {
   up(); hush(); const Z = 1600, c = mk(Z), g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, Z, Z); g.drawImage($('cPaint'), 0, 0, Z, Z); g.drawImage($('cLine'), 0, 0, Z, Z);
-  const u = c.toDataURL('image/png'); $('shot').src = u; let top = false; try { top = window.top === window; } catch (e) { /* in una cornice */ } $('aDown').hidden = !top; $('aDown').href = u; $('aDown').download = `wolmuti-${pic}.png`; chime(); joyUntil = performance.now() + 2500; $('dSave').showModal();
+  const u = c.toDataURL('image/png'); $('shot').src = u; let top = false; try { top = window.top === window; } catch (e) { /* in una cornice */ } $('aDown').hidden = !top; $('aDown').href = u; $('aDown').download = `wolmuti-${pic}.png`; chime(); joyUntil = performance.now() + 2500; $('saveMsg').textContent = ''; $('dSave').showModal();
 };
+if (APP) $('aDown').onclick = e => { e.preventDefault(); APP.save($('shot').src.split(',')[1], `wolmuti-${pic}.png`); };
 // ---------- Avvio ----------
 document.querySelector('.half.a').innerHTML = svg('dragon', false); document.querySelector('.half.b').innerHTML = svg('dragon', true);
 $('sky').innerHTML = '<svg viewBox="0 0 1000 400" preserveAspectRatio="none"><path d="M0 120Q250 10 520 110T1000 70V400H0Z" fill="#8ed9a0"/><path d="M0 220Q300 110 600 220T1000 190V400H0Z" fill="#58c676"/></svg>';
 const hot = window.claude && window.claude.hot; if (hot && hot.snapshot) hot.snapshot(() => { keep(); return { screen, pic }; });
 function start(d) { texts(); if (d && d.screen === 'play' && ART[d.pic] !== undefined) open(d.pic, true); else if (d && d.screen === 'pick') goPick(); else goHome(); requestAnimationFrame(frame); }
-window.__game = { S, get undo() { return undo.length; }, get loading() { return loading; }, get talking() { return talking; }, get tale() { return tale; }, get audio() { return AC && { state: AC.state, beat }; }, zone, labels: () => labels };
+window.__game = { S, get undo() { return undo.length; }, get loading() { return loading; }, get talking() { return talking; }, get heard() { return !!heard; }, get tale() { return tale; }, get audio() { return AC && { state: AC.state, beat }; }, zone, labels: () => labels };
 if (hot && hot.ready) hot.ready(start); else start(hot && hot.data);
 // Doppio tocco: oltre a touch-action (style.css), il secondo tocco ravvicinato non arriva al browser come ingrandimento.
 let tapT = 0;

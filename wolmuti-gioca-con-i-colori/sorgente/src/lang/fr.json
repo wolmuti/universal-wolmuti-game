@@ -93,7 +93,7 @@
  "sounds": "Sons",
  "inside": "Rester dans les lignes",
  "insideInfo": "La couleur reste dans la partie touchée. Désactive pour colorier partout.",
- "noVoice": "Cet appareil n’a pas de voix française : les histoires se lisent dans la bulle.",
+ "noVoice": "La voix ne s’est pas chargée : les histoires se lisent dans la bulle.",
  "settings": "Réglages",
  "language": "Langue",
  "manual": "Manuel",
@@ -125,11 +125,11 @@
    "Ils s’enregistrent tout seuls sur cet appareil et n’en sortent pas. Pour en garder un dans tes photos, utilise « Garder »."
   ]
  ],
- "newsTitle": "Nouveautés de la version 0.1.0-beta.1",
- "news": "Première version d’essai : 89 dessins dans 11 thèmes, une feuille libre, 8 façons de colorier, une histoire pour chaque dessin, une musique originale et cinq langues.",
- "info": "Âge conseillé : dès 3 ans, avec un adulte à côté. Aucune publicité, aucun achat, aucune donnée collectée. Imaginé par nous, réalisé avec l’IA : code, dessins, histoires et musique.",
+ "newsTitle": "Nouveautés de la version 0.1.3",
+ "news": "Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.",
+ "info": "Âge conseillé : dès 3 ans, avec un adulte à côté. Aucune publicité, aucun achat, aucune donnée collectée. Imaginé par nous, réalisé avec l’IA : code, dessins, histoires, voix et musique.",
  "parts": "Composants",
- "partsInfo": "Polices Montserrat et Inter, sous licence SIL Open Font License 1.1. Tout le reste est original.",
+ "partsInfo": "Polices Montserrat et Inter, sous licence SIL Open Font License 1.1. Voix italienne : « Luna » d’ElevenLabs. Voix des autres langues : Supertonic 3 de Supertone Inc. (modèle sous licence OpenRAIL-M). Les voix sont créées avec l’IA, et non lues par une personne. Tout le reste est original.",
  "licence": "Licence d’utilisation",
  "ofl": "Texte de la licence des polices",
  "bugInfo": "Écris à support@wolmuti.com et ajoute ces lignes. Rien ne part tout seul : c’est toi qui lis et qui envoies.",
@@ -652,5 +652,9 @@
    "Avec six cubes j’ai construit un château. Il est tombé, alors j’ai fait un train. Il est tombé, alors un dragon !",
    "Avec les cubes, on ne se trompe jamais."
   ]
- }
+ },
+ "appSave": "Enregistrer dans les photos",
+ "appInfo": "Le dessin s’enregistre dans les photos de cet appareil. Si le téléphone demande où, choisis un dossier.",
+ "appSaved": "C’est fait : le dessin est enregistré.",
+ "appFail": "Je n’ai pas réussi à l’enregistrer. Le dessin est toujours là : réessaie."
 }

@@ -1,7 +1,7 @@
-const {chromium,devices}=require('playwright');
-(async()=>{const b=await chromium.launch();const O=__dirname+'/out/';const err=[];
+const {chromium,devices}=require('/opt/node-tools/node_modules/playwright');
+(async()=>{const W=await require('./server.js')(__dirname+'/out');const b=await chromium.launch();const O=__dirname+'/out/';const err=[];
 const run=async(name,opt)=>{const c=await b.newContext({locale:'it-IT',...opt});const p=await c.newPage();p.on('pageerror',e=>err.push(name+' '+e.message));p.on('console',m=>m.type()==='error'&&err.push(name+' '+m.text()));
- await p.goto('file://'+__dirname+'/out/index.html');await p.waitForTimeout(500);await p.screenshot({path:O+name+'-1.png'});
+ await p.goto(W.url);await p.waitForTimeout(500);await p.screenshot({path:O+name+'-1.png'});
  await p.click('#bPlay');await p.waitForTimeout(300);await p.screenshot({path:O+name+'-2.png'});
  await p.click('#cards [data-id=elephant]');await p.waitForFunction(()=>!__game.loading);
  const r=await p.locator('#paper').boundingBox();const P=(x,y)=>[r.x+x/1000*r.width,r.y+y/1000*r.height];
@@ -31,4 +31,4 @@ await p.click('#bClear');await p.click('#bYes');console.log('pulito',await px(85
 for(const id of await p.evaluate(()=>Object.keys(ART))){await p.evaluate(i=>open(i,true),id);await p.waitForFunction(()=>!__game.loading);process.stdout.write(id+':'+await p.evaluate(()=>{const n={};for(const v of labels)n[v]=(n[v]||0)+1;return Object.entries(n).filter(([k,v])=>k!='0'&&v>300).length+'/'+Object.entries(n).filter(([k,v])=>k!='0'&&v<=300).length})+' ');}
 console.log();
 if(process.argv[2]!=='tel'){await run('pc',{viewport:{width:1280,height:800}});await run('oriz',{viewport:{width:844,height:390},hasTouch:true});await run('tablet',{viewport:{width:768,height:1024}});}
-console.log('errori',err);await b.close()})()
+console.log('errori',err);await b.close();W.close()})()

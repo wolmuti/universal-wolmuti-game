@@ -12,7 +12,7 @@ O Software é desenvolvido e distribuído com o nome wolmuti por Fly System di T
 A wolmuti concede-lhe uma licença gratuita, não exclusiva e não transmissível para instalar e utilizar o Software. Não pode vendê-lo, alugá-lo ou distribuí-lo como produto seu, nem retirar as referências à wolmuti. Todos os direitos não concedidos expressamente continuam a pertencer à wolmuti.
 
 3. SEM COMPRAS E SEM PUBLICIDADE
-O jogo é gratuito e é uma versão de teste (beta). Não contém compras, publicidade ou assinaturas.
+O jogo é gratuito e é uma versão de teste. Não contém compras, publicidade ou assinaturas.
 
 4. SEM GARANTIA
 O Software é fornecido gratuitamente «tal como está». Nos limites permitidos pela lei, a wolmuti não garante que funcione sem erros ou interrupções, em todos os dispositivos e navegadores, nem que o progresso guardado não se perca.
